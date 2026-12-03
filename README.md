@@ -1,4 +1,4 @@
-# 🚦 RoadGuard AI
+# 🚦 Accident Risk Prediction
 ## AI-Based Road Accident Risk Prediction and Hotspot Detection System
 
 ### 📌 Project Overview
