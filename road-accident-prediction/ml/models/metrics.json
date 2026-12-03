@@ -1,0 +1,69 @@
+{
+  "dataset_notice": "Evaluated on synthetic educational location-time observations using 5-fold location-grouped cross-validation (2 corridors held out per fold).",
+  "validation_strategy": "5-Fold Location-Grouped Cross-Validation",
+  "total_observations": 720,
+  "class_distribution": {
+    "Medium Risk": 261,
+    "High Risk": 377,
+    "Low Risk": 82
+  },
+  "accuracy": 0.8139,
+  "macro_precision": 0.7984,
+  "macro_recall": 0.7242,
+  "macro_f1": 0.7441,
+  "confusion_matrix": [
+    [
+      37,
+      44,
+      1
+    ],
+    [
+      11,
+      225,
+      25
+    ],
+    [
+      0,
+      53,
+      324
+    ]
+  ],
+  "labels": [
+    "Low Risk",
+    "Medium Risk",
+    "High Risk"
+  ],
+  "per_class": {
+    "Low Risk": {
+      "precision": 0.7708,
+      "recall": 0.4512,
+      "f1_score": 0.5692,
+      "support": 82
+    },
+    "Medium Risk": {
+      "precision": 0.6988,
+      "recall": 0.8621,
+      "f1_score": 0.7719,
+      "support": 261
+    },
+    "High Risk": {
+      "precision": 0.9257,
+      "recall": 0.8594,
+      "f1_score": 0.8913,
+      "support": 377
+    }
+  },
+  "feature_importances": {
+    "latitude": 0.0324,
+    "longitude": 0.0396,
+    "historical_frequency": 0.1266,
+    "weather_code": 0.1964,
+    "road_code": 0.0855,
+    "traffic_code": 0.1087,
+    "time_code": 0.0514,
+    "road_type_code": 0.0658,
+    "visibility_km": 0.2146,
+    "day_code": 0.0187,
+    "speed_limit": 0.0602
+  }
+}

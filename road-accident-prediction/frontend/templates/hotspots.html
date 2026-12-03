@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Hotspot Detection — RoadGuard AI{% endblock %}
+{% block content %}
+<h1 class="h4 fw-bold mb-1">DBSCAN Accident Hotspot Detection</h1>
+<p class="small text-muted mb-3">Historical coordinate clusters computed from synthetic accident records</p>
+
+<div class="card-clean p-3 mb-3">
+  <div id="hotspot-map"></div>
+</div>
+
+<div class="card-clean p-3">
+  <div class="table-responsive">
+    <table class="table table-sm align-middle mb-0">
+      <thead>
+        <tr class="small text-muted">
+          <th>Cluster</th><th>Centroid</th><th>Incidents</th><th>Radius</th><th>Density</th><th>Tier</th><th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="hotspots-body"></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+fetch("/api/hotspots").then(r => r.json()).then(data => {
+  const map = L.map("hotspot-map").setView([12.9716, 77.60], 11);
+  L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png").addTo(map);
+  const tbody = document.getElementById("hotspots-body");
+  for (const h of data.hotspots || []) {
+    const color = h.risk_level === "High Risk" ? "#DC2626" : h.risk_level === "Medium Risk" ? "#D97706" : "#16A34A";
+    L.circle([h.centroid_lat, h.centroid_lon], { radius: Math.max(h.radius_km * 1000, 320), color, fillOpacity: 0.18 }).addTo(map);
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td></td><td class="tabular-nums small"></td><td class="tabular-nums"></td><td class="tabular-nums"></td><td class="tabular-nums"></td><td></td><td></td>`;
+    tr.cells[0].textContent = `#${h.cluster_id} ${h.zone_name}`;
+    tr.cells[1].textContent = `${h.centroid_lat.toFixed(4)}, ${h.centroid_lon.toFixed(4)}`;
+    tr.cells[2].textContent = `${h.accident_count} (${h.severe_count} severe)`;
+    tr.cells[3].textContent = `${h.radius_km} km`;
+    tr.cells[4].textContent = `${h.density_per_sq_km}/km²`;
+    tr.cells[5].appendChild(renderRiskBadge(h.risk_level));
+    const link = document.createElement("a");
+    link.href = `/map?lat=${h.centroid_lat}&lon=${h.centroid_lon}`;
+    link.className = "btn btn-outline-dark btn-sm";
+    link.textContent = "Inspect";
+    tr.cells[6].appendChild(link);
+    tbody.appendChild(tr);
+  }
+});
+</script>
+{% endblock %}

@@ -1,0 +1,6 @@
+{
+  "name": "RoadGuard AI — Road Accident Risk Prediction & Hotspot Detection",
+  "description": "Educational AI-based road accident risk prediction, DBSCAN geospatial hotspot detection, interactive Leaflet mapping, and historical safety analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

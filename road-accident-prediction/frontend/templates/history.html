@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}Prediction History — RoadGuard AI{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <h1 class="h4 fw-bold mb-0">Prediction History</h1>
+  <button id="clear-history-btn" class="btn btn-outline-danger btn-sm">Clear History</button>
+</div>
+<div class="card-clean p-3 mb-3 row g-2">
+  <div class="col-md-5"><input id="hist-q" class="form-control form-control-sm" placeholder="Search location..." /></div>
+  <div class="col-md-4">
+    <select id="hist-risk" class="form-select form-select-sm">
+      <option value="All">All Categories</option>
+      <option value="Low Risk">Low Risk</option>
+      <option value="Medium Risk">Medium Risk</option>
+      <option value="High Risk">High Risk</option>
+    </select>
+  </div>
+  <div class="col-md-3"><input id="hist-date" type="date" class="form-control form-control-sm" /></div>
+</div>
+<div class="card-clean p-3">
+  <div class="table-responsive">
+    <table class="table table-sm align-middle mb-0">
+      <thead><tr class="small text-muted"><th>ID</th><th>Location</th><th>Conditions</th><th>Risk</th><th>Score</th><th>Actions</th></tr></thead>
+      <tbody id="hist-body"></tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+async function loadHistory() {
+  const qs = new URLSearchParams();
+  const q = document.getElementById("hist-q").value.trim();
+  const risk = document.getElementById("hist-risk").value;
+  const date = document.getElementById("hist-date").value;
+  if (q) qs.set("q", q);
+  if (risk !== "All") qs.set("risk", risk);
+  if (date) qs.set("date", date);
+  const res = await fetch(`/api/history?${qs.toString()}`);
+  const data = await res.json();
+  const tbody = document.getElementById("hist-body");
+  tbody.textContent = "";
+  for (const r of data.records || []) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td class="tabular-nums small"></td><td></td><td class="small text-muted"></td><td></td><td class="tabular-nums fw-bold"></td><td></td>`;
+    tr.cells[0].textContent = `#${r.id}`;
+    tr.cells[1].textContent = r.location_name;
+    tr.cells[2].textContent = `${r.weather_condition} / ${r.road_condition} / ${r.traffic_density}`;
+    tr.cells[3].appendChild(renderRiskBadge(r.risk_category));
+    tr.cells[4].textContent = r.risk_score;
+    const view = document.createElement("a");
+    view.href = `/result/${r.id}`;
+    view.className = "btn btn-outline-dark btn-sm me-1";
+    view.textContent = "View";
+    const del = document.createElement("button");
+    del.className = "btn btn-outline-danger btn-sm";
+    del.textContent = "Delete";
+    del.addEventListener("click", async () => {
+      await fetch(`/api/history/${r.id}`, { method: "DELETE" });
+      loadHistory();
+    });
+    tr.cells[5].append(view, del);
+    tbody.appendChild(tr);
+  }
+}
+["hist-q", "hist-risk", "hist-date"].forEach(id => document.getElementById(id).addEventListener("input", loadHistory));
+document.getElementById("clear-history-btn").addEventListener("click", async () => {
+  await fetch("/api/history", { method: "DELETE" });
+  loadHistory();
+});
+loadHistory();
+</script>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Prediction Results — RoadGuard AI{% endblock %}
+{% block content %}
+<div id="result-root" data-pred-id="{{ pred_id or '' }}" class="card-clean p-4">
+  <p class="text-muted small mb-0">Loading prediction result...</p>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+(function () {
+  const root = document.getElementById("result-root");
+  const predId = root.dataset.predId;
+  if (!predId) {
+    root.innerHTML = `<p class="mb-2">No prediction selected.</p><a href="/predict" class="btn btn-dark btn-sm">Run Prediction</a>`;
+    return;
+  }
+  fetch(`/api/history/${predId}`).then(r => r.json()).then(data => {
+    const rec = data.record;
+    if (!rec) { root.textContent = "Prediction record not found."; return; }
+    root.textContent = "";
+    const title = document.createElement("h1");
+    title.className = "h4 fw-bold";
+    title.textContent = `${rec.location_name} — ${rec.risk_category} (${rec.risk_score}/100)`;
+    root.appendChild(title);
+
+    const coords = document.createElement("p");
+    coords.className = "small text-muted tabular-nums";
+    coords.textContent = `Coordinates: ${rec.latitude}, ${rec.longitude} · ${rec.weather_condition} · ${rec.road_condition} · ${rec.traffic_density} Traffic · ${rec.created_at}`;
+    root.appendChild(coords);
+
+    const recList = document.createElement("ul");
+    recList.className = "mt-3";
+    for (const r of rec.safety_recommendations || []) {
+      const li = document.createElement("li");
+      li.textContent = r;
+      recList.appendChild(li);
+    }
+    root.appendChild(recList);
+
+    const mapLink = document.createElement("a");
+    mapLink.href = `/map?lat=${rec.latitude}&lon=${rec.longitude}`;
+    mapLink.className = "btn btn-dark btn-sm mt-3";
+    mapLink.textContent = "View Location on Map";
+    root.appendChild(mapLink);
+  });
+})();
+</script>
+{% endblock %}

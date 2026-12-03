@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}RoadGuard AI — Home{% endblock %}
+{% block content %}
+<div class="p-4 p-md-5 mb-4 text-white rounded-3" style="background-color: #0b1528;">
+  <div class="col-lg-9">
+    <p class="text-success small fw-semibold mb-2">Educational Decision-Support Platform</p>
+    <h1 class="display-6 fw-bold">AI-Based Road Accident Risk Prediction &amp; Hotspot Detection</h1>
+    <p class="lead text-light opacity-75 mt-3">
+      Identify accident-prone road corridors using DBSCAN spatial clustering and estimate
+      relative situational risk using a Random Forest classifier trained on environmental,
+      traffic, road, and visibility attributes.
+    </p>
+    <div class="d-flex flex-wrap gap-2 mt-4">
+      <a href="/predict" class="btn btn-success fw-semibold">Predict Risk</a>
+      <a href="/map" class="btn btn-outline-light">Explore Map</a>
+    </div>
+  </div>
+</div>
+
+<div class="row g-4 mb-4">
+  <div class="col-md-6">
+    <div class="card-clean p-4 h-100">
+      <h2 class="h5 fw-bold">Project Objective</h2>
+      <p class="text-muted small mb-0">
+        Analyze historical synthetic accident records alongside traffic, road, weather, and
+        temporal conditions to classify relative road-segment risk (Low, Medium, High),
+        surface dense accident hotspots, and recommend practical driving precautions.
+      </p>
+    </div>
+  </div>
+  <div class="col-md-6">
+    <div class="card-clean p-4 h-100">
+      <h2 class="h5 fw-bold">How the System Works</h2>
+      <ol class="small text-muted mb-0 ps-3">
+        <li>Select a location on the Leaflet map or enter latitude &amp; longitude.</li>
+        <li>Provide weather, road condition, traffic density, visibility, and speed limit.</li>
+        <li>Random Forest inference + SQLite spatial proximity compute a 0–100 relative risk score.</li>
+        <li>DBSCAN clustering identifies dense historical incident zones on the interactive map.</li>
+      </ol>
+    </div>
+  </div>
+</div>
+{% endblock %}
