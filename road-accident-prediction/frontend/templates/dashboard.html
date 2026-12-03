@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Dashboard — RoadGuard AI{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+  <div>
+    <h1 class="h4 fw-bold mb-0">Analytics Dashboard</h1>
+    <p class="small text-muted mb-0">Live SQLite statistics and Chart.js visualizations</p>
+  </div>
+</div>
+
+<div class="row g-3 mb-4">
+  <div class="col-6 col-md-4 col-lg-2"><div class="card-clean p-3"><div class="small text-muted">Historical Records</div><div id="kpi-accidents" class="h4 fw-bold tabular-nums mb-0">--</div></div></div>
+  <div class="col-6 col-md-4 col-lg-2"><div class="card-clean p-3"><div class="small text-muted">Predictions</div><div id="kpi-predictions" class="h4 fw-bold tabular-nums mb-0">--</div></div></div>
+  <div class="col-6 col-md-4 col-lg-2"><div class="card-clean p-3"><div class="small text-muted">Low Risk</div><div id="kpi-low" class="h4 fw-bold text-success tabular-nums mb-0">--</div></div></div>
+  <div class="col-6 col-md-4 col-lg-2"><div class="card-clean p-3"><div class="small text-muted">Medium Risk</div><div id="kpi-medium" class="h4 fw-bold text-warning tabular-nums mb-0">--</div></div></div>
+  <div class="col-6 col-md-4 col-lg-2"><div class="card-clean p-3"><div class="small text-muted">High Risk</div><div id="kpi-high" class="h4 fw-bold text-danger tabular-nums mb-0">--</div></div></div>
+  <div class="col-6 col-md-4 col-lg-2"><div class="card-clean p-3"><div class="small text-muted">Hotspots</div><div id="kpi-hotspots" class="h4 fw-bold tabular-nums mb-0">--</div></div></div>
+</div>
+
+<div class="row g-4">
+  <div class="col-lg-6"><div class="card-clean p-3"><h2 class="h6 fw-bold">Accident Risk Distribution</h2><canvas id="chart-distribution"></canvas></div></div>
+  <div class="col-lg-6"><div class="card-clean p-3"><h2 class="h6 fw-bold">Weather-Wise Analysis</h2><canvas id="chart-weather"></canvas></div></div>
+  <div class="col-lg-6"><div class="card-clean p-3"><h2 class="h6 fw-bold">Time-of-Day Analysis</h2><canvas id="chart-time"></canvas></div></div>
+  <div class="col-lg-6"><div class="card-clean p-3"><h2 class="h6 fw-bold">Road-Type Analysis</h2><canvas id="chart-road"></canvas></div></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+{% endblock %}

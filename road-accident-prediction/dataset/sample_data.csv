@@ -1,0 +1,721 @@
+observation_id,zone_group,location_name,latitude,longitude,historical_frequency,weather_condition,road_condition,traffic_density,time_of_day,road_type,visibility_km,day_of_week,speed_limit,record_type,risk_level
+1,Z01_SILK_BOARD,Silk Board Junction,12.92666,77.613062,5,Clear,Damaged,Low,Evening,Highway,8.4,Wednesday,60,non_accident_exposure,Medium Risk
+2,Z02_HEBBAL,Hebbal Flyover Interchange,13.038235,77.600636,32,Foggy,Dry,High,Evening,Highway,3.4,Tuesday,100,non_accident_exposure,High Risk
+3,Z03_KR_PURAM,KR Puram Cable Bridge,13.021416,77.701665,0,Foggy,Damaged,Medium,Morning,Urban Road,3.3,Friday,70,accident_observed,High Risk
+4,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.952245,77.689259,10,Clear,Wet,Medium,Afternoon,Urban Road,7.4,Saturday,35,non_accident_exposure,Medium Risk
+5,Z05_ECITY,Electronic City Elevated Hwy,12.840918,77.652408,20,Clear,Dry,High,Morning,Highway,7.3,Wednesday,80,accident_observed,High Risk
+6,Z06_MEKHRI,Mekhri Circle Underpass,13.039154,77.553463,5,Rainy,Wet,Low,Night,Urban Road,4.0,Tuesday,60,accident_observed,High Risk
+7,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.031103,77.53711,19,Clear,Damaged,Low,Night,Highway,6.4,Tuesday,45,accident_observed,High Risk
+8,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.904676,77.476501,15,Rainy,Dry,Low,Night,Rural Road,6.2,Tuesday,50,accident_observed,Medium Risk
+9,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.946835,77.667652,0,Foggy,Wet,Medium,Evening,Urban Road,1.2,Monday,30,accident_observed,High Risk
+10,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.10503,77.596753,22,Clear,Damaged,Medium,Afternoon,Rural Road,9.8,Monday,55,accident_observed,Medium Risk
+11,Z01_SILK_BOARD,Silk Board Junction,12.907935,77.612266,5,Rainy,Wet,Medium,Night,Highway,5.3,Saturday,60,accident_observed,High Risk
+12,Z02_HEBBAL,Hebbal Flyover Interchange,13.05708,77.612758,1,Rainy,Wet,High,Morning,Urban Road,5.6,Sunday,60,accident_observed,High Risk
+13,Z03_KR_PURAM,KR Puram Cable Bridge,12.997383,77.69021,21,Cloudy,Dry,Medium,Night,Highway,9.3,Friday,80,accident_observed,High Risk
+14,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.957321,77.692584,24,Clear,Dry,High,Afternoon,Urban Road,9.1,Monday,65,accident_observed,Medium Risk
+15,Z05_ECITY,Electronic City Elevated Hwy,12.813673,77.643055,0,Rainy,Damaged,High,Afternoon,Rural Road,3.4,Wednesday,60,accident_observed,High Risk
+16,Z06_MEKHRI,Mekhri Circle Underpass,13.015346,77.587636,16,Cloudy,Dry,High,Night,Urban Road,10.2,Monday,60,accident_observed,High Risk
+17,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.021856,77.537946,19,Cloudy,Dry,Low,Evening,Highway,6.6,Sunday,85,accident_observed,High Risk
+18,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.932824,77.498437,0,Clear,Dry,High,Night,Urban Road,9.7,Thursday,70,non_accident_exposure,Medium Risk
+19,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.984349,77.642704,22,Clear,Dry,Medium,Evening,Urban Road,8.0,Wednesday,55,non_accident_exposure,Medium Risk
+20,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.094201,77.596942,22,Foggy,Damaged,High,Night,Rural Road,1.4,Friday,55,accident_observed,High Risk
+21,Z01_SILK_BOARD,Silk Board Junction,12.887172,77.651396,0,Foggy,Damaged,High,Afternoon,Urban Road,2.9,Wednesday,80,accident_observed,High Risk
+22,Z02_HEBBAL,Hebbal Flyover Interchange,13.041264,77.593913,32,Cloudy,Dry,Low,Night,Highway,6.3,Monday,80,accident_observed,High Risk
+23,Z03_KR_PURAM,KR Puram Cable Bridge,12.999663,77.694628,18,Rainy,Wet,Low,Afternoon,Highway,1.7,Wednesday,80,non_accident_exposure,High Risk
+24,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.979952,77.728832,0,Foggy,Dry,Low,Afternoon,Urban Road,1.6,Saturday,45,non_accident_exposure,Medium Risk
+25,Z05_ECITY,Electronic City Elevated Hwy,12.844525,77.665805,21,Clear,Wet,Low,Night,Highway,10.6,Tuesday,70,accident_observed,High Risk
+26,Z06_MEKHRI,Mekhri Circle Underpass,13.011274,77.585093,16,Cloudy,Dry,Medium,Evening,Urban Road,8.5,Thursday,50,accident_observed,Medium Risk
+27,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.055012,77.565836,0,Clear,Damaged,Medium,Evening,Rural Road,11.8,Saturday,45,accident_observed,Medium Risk
+28,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.90867,77.480786,15,Foggy,Damaged,Low,Afternoon,Rural Road,2.4,Friday,60,non_accident_exposure,High Risk
+29,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.98178,77.631491,19,Foggy,Wet,High,Morning,Urban Road,2.5,Saturday,55,accident_observed,High Risk
+30,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.128224,77.575466,0,Foggy,Wet,Medium,Evening,Rural Road,2.4,Sunday,65,non_accident_exposure,High Risk
+31,Z01_SILK_BOARD,Silk Board Junction,12.920182,77.621365,18,Clear,Dry,High,Afternoon,Highway,7.6,Saturday,60,accident_observed,Medium Risk
+32,Z02_HEBBAL,Hebbal Flyover Interchange,13.032583,77.60097,32,Cloudy,Dry,Medium,Morning,Highway,9.5,Thursday,60,non_accident_exposure,Medium Risk
+33,Z03_KR_PURAM,KR Puram Cable Bridge,12.978172,77.660992,2,Cloudy,Dry,Low,Afternoon,Urban Road,7.8,Tuesday,70,non_accident_exposure,Low Risk
+34,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.962956,77.696472,25,Foggy,Damaged,High,Afternoon,Urban Road,1.9,Wednesday,35,accident_observed,High Risk
+35,Z05_ECITY,Electronic City Elevated Hwy,12.843829,77.669407,19,Clear,Wet,Low,Afternoon,Highway,8.9,Friday,90,non_accident_exposure,Medium Risk
+36,Z06_MEKHRI,Mekhri Circle Underpass,13.026779,77.556079,5,Cloudy,Damaged,High,Afternoon,Urban Road,10.5,Saturday,30,non_accident_exposure,Medium Risk
+37,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.028563,77.549358,18,Clear,Dry,High,Evening,Highway,8.3,Tuesday,45,accident_observed,Medium Risk
+38,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.903961,77.481771,15,Clear,Damaged,Medium,Night,Rural Road,12.0,Wednesday,60,accident_observed,High Risk
+39,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.993725,77.613438,0,Clear,Wet,Low,Morning,Rural Road,9.5,Saturday,30,non_accident_exposure,Low Risk
+40,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.106255,77.591018,21,Clear,Dry,Low,Morning,Rural Road,11.0,Thursday,85,accident_observed,Medium Risk
+41,Z01_SILK_BOARD,Silk Board Junction,12.911735,77.621974,18,Clear,Dry,Medium,Night,Highway,9.8,Saturday,40,non_accident_exposure,Medium Risk
+42,Z02_HEBBAL,Hebbal Flyover Interchange,13.01368,77.573303,14,Foggy,Dry,Medium,Afternoon,Urban Road,2.8,Sunday,80,non_accident_exposure,High Risk
+43,Z03_KR_PURAM,KR Puram Cable Bridge,13.006304,77.68363,21,Rainy,Wet,Low,Night,Highway,4.0,Wednesday,60,non_accident_exposure,High Risk
+44,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.959241,77.705274,25,Clear,Dry,High,Morning,Urban Road,9.1,Wednesday,45,non_accident_exposure,Medium Risk
+45,Z05_ECITY,Electronic City Elevated Hwy,12.86469,77.643503,0,Clear,Dry,High,Evening,Rural Road,7.7,Saturday,60,accident_observed,Medium Risk
+46,Z06_MEKHRI,Mekhri Circle Underpass,13.016909,77.588352,16,Clear,Dry,High,Evening,Urban Road,8.6,Saturday,30,accident_observed,Medium Risk
+47,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.027012,77.543158,19,Rainy,Wet,High,Night,Highway,5.6,Sunday,75,accident_observed,High Risk
+48,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.876413,77.466037,0,Cloudy,Dry,Medium,Afternoon,Rural Road,9.4,Sunday,70,non_accident_exposure,Low Risk
+49,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.985759,77.632192,16,Foggy,Damaged,Medium,Morning,Urban Road,1.9,Thursday,55,accident_observed,High Risk
+50,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.10192,77.593969,22,Cloudy,Dry,High,Evening,Rural Road,9.4,Friday,95,accident_observed,High Risk
+51,Z01_SILK_BOARD,Silk Board Junction,12.895342,77.600607,0,Foggy,Wet,High,Morning,Urban Road,0.9,Saturday,50,accident_observed,High Risk
+52,Z02_HEBBAL,Hebbal Flyover Interchange,13.035583,77.601651,32,Clear,Dry,High,Afternoon,Highway,7.7,Friday,90,accident_observed,High Risk
+53,Z03_KR_PURAM,KR Puram Cable Bridge,13.001774,77.69057,21,Cloudy,Dry,Medium,Evening,Highway,11.1,Monday,80,accident_observed,High Risk
+54,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.934629,77.67206,0,Cloudy,Damaged,High,Afternoon,Rural Road,9.8,Wednesday,55,non_accident_exposure,Medium Risk
+55,Z05_ECITY,Electronic City Elevated Hwy,12.84951,77.650507,19,Clear,Wet,High,Evening,Highway,9.6,Saturday,90,accident_observed,High Risk
+56,Z06_MEKHRI,Mekhri Circle Underpass,13.017796,77.577879,16,Cloudy,Dry,High,Morning,Urban Road,9.1,Monday,40,non_accident_exposure,Medium Risk
+57,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.045318,77.522712,1,Cloudy,Dry,Low,Evening,Urban Road,8.7,Sunday,75,non_accident_exposure,Low Risk
+58,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.910344,77.491092,15,Rainy,Wet,Medium,Morning,Rural Road,3.8,Friday,50,accident_observed,High Risk
+59,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.971745,77.643789,22,Cloudy,Wet,High,Afternoon,Urban Road,11.5,Saturday,35,accident_observed,High Risk
+60,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.12427,77.618417,0,Foggy,Wet,Medium,Evening,Rural Road,1.2,Thursday,65,accident_observed,High Risk
+61,Z01_SILK_BOARD,Silk Board Junction,12.908527,77.61691,13,Rainy,Damaged,Medium,Afternoon,Highway,4.0,Tuesday,50,accident_observed,High Risk
+62,Z02_HEBBAL,Hebbal Flyover Interchange,13.032594,77.589727,30,Foggy,Damaged,High,Evening,Highway,2.0,Saturday,60,accident_observed,High Risk
+63,Z03_KR_PURAM,KR Puram Cable Bridge,13.026108,77.710962,0,Cloudy,Dry,Medium,Morning,Urban Road,11.3,Monday,80,accident_observed,Medium Risk
+64,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.965584,77.701104,25,Clear,Dry,High,Evening,Urban Road,11.0,Tuesday,75,accident_observed,Medium Risk
+65,Z05_ECITY,Electronic City Elevated Hwy,12.846201,77.657847,21,Cloudy,Wet,High,Night,Highway,11.2,Tuesday,100,accident_observed,High Risk
+66,Z06_MEKHRI,Mekhri Circle Underpass,12.98095,77.605582,0,Cloudy,Dry,Low,Morning,Rural Road,11.8,Tuesday,70,non_accident_exposure,Low Risk
+67,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.032306,77.536326,19,Clear,Dry,Medium,Afternoon,Highway,10.3,Sunday,55,non_accident_exposure,Medium Risk
+68,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.911406,77.484111,15,Rainy,Wet,High,Evening,Rural Road,3.4,Tuesday,60,accident_observed,High Risk
+69,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.993496,77.667865,1,Clear,Dry,Low,Evening,Rural Road,7.9,Sunday,65,non_accident_exposure,Low Risk
+70,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.100037,77.582679,5,Rainy,Damaged,High,Night,Rural Road,1.9,Monday,75,accident_observed,High Risk
+71,Z01_SILK_BOARD,Silk Board Junction,12.918827,77.628609,18,Clear,Dry,High,Night,Highway,10.5,Friday,40,accident_observed,High Risk
+72,Z02_HEBBAL,Hebbal Flyover Interchange,13.004499,77.618483,0,Cloudy,Dry,High,Evening,Urban Road,7.5,Friday,80,non_accident_exposure,Medium Risk
+73,Z03_KR_PURAM,KR Puram Cable Bridge,12.994857,77.684151,21,Clear,Dry,Low,Morning,Highway,7.9,Tuesday,90,accident_observed,Medium Risk
+74,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.9575,77.698484,25,Foggy,Damaged,High,Night,Urban Road,1.0,Saturday,35,accident_observed,High Risk
+75,Z05_ECITY,Electronic City Elevated Hwy,12.829796,77.675844,0,Clear,Dry,Low,Afternoon,Rural Road,7.5,Thursday,90,non_accident_exposure,Low Risk
+76,Z06_MEKHRI,Mekhri Circle Underpass,13.013393,77.581379,16,Clear,Wet,High,Morning,Urban Road,6.4,Saturday,30,accident_observed,Medium Risk
+77,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.02395,77.540819,19,Foggy,Wet,Medium,Night,Highway,1.3,Thursday,45,accident_observed,High Risk
+78,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.936645,77.514122,0,Clear,Dry,High,Evening,Urban Road,11.5,Friday,90,accident_observed,Medium Risk
+79,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.985327,77.642661,22,Rainy,Wet,Low,Evening,Urban Road,1.5,Tuesday,55,accident_observed,High Risk
+80,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.094698,77.59937,22,Clear,Dry,High,Morning,Rural Road,10.0,Sunday,95,accident_observed,High Risk
+81,Z01_SILK_BOARD,Silk Board Junction,12.897759,77.604538,0,Clear,Dry,Medium,Afternoon,Urban Road,11.7,Monday,60,non_accident_exposure,Low Risk
+82,Z02_HEBBAL,Hebbal Flyover Interchange,13.027745,77.58975,25,Clear,Dry,Medium,Evening,Highway,9.4,Thursday,70,accident_observed,High Risk
+83,Z03_KR_PURAM,KR Puram Cable Bridge,13.001294,77.688391,21,Foggy,Wet,Low,Evening,Highway,3.0,Thursday,80,accident_observed,High Risk
+84,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.941112,77.67179,0,Cloudy,Dry,Medium,Morning,Urban Road,9.2,Monday,75,non_accident_exposure,Low Risk
+85,Z05_ECITY,Electronic City Elevated Hwy,12.847974,77.653519,21,Cloudy,Dry,Medium,Night,Highway,6.2,Saturday,70,accident_observed,High Risk
+86,Z06_MEKHRI,Mekhri Circle Underpass,13.01462,77.58302,16,Rainy,Wet,High,Morning,Urban Road,3.2,Saturday,40,non_accident_exposure,High Risk
+87,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.000627,77.518314,0,Clear,Damaged,Low,Night,Rural Road,10.0,Monday,55,accident_observed,Medium Risk
+88,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.904117,77.483619,15,Rainy,Damaged,Medium,Morning,Rural Road,3.1,Monday,70,accident_observed,High Risk
+89,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.986041,77.639265,21,Clear,Wet,High,Afternoon,Urban Road,9.5,Thursday,55,non_accident_exposure,Medium Risk
+90,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.122098,77.572522,0,Clear,Damaged,Medium,Morning,Urban Road,8.9,Thursday,65,accident_observed,Medium Risk
+91,Z01_SILK_BOARD,Silk Board Junction,12.913253,77.623393,18,Clear,Dry,Low,Afternoon,Highway,9.6,Thursday,60,non_accident_exposure,Low Risk
+92,Z02_HEBBAL,Hebbal Flyover Interchange,13.029606,77.597797,32,Cloudy,Dry,High,Afternoon,Highway,6.3,Tuesday,100,accident_observed,High Risk
+93,Z03_KR_PURAM,KR Puram Cable Bridge,12.985249,77.715182,0,Rainy,Wet,High,Morning,Rural Road,6.3,Monday,60,non_accident_exposure,High Risk
+94,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.964519,77.706059,25,Foggy,Damaged,Low,Evening,Urban Road,2.9,Tuesday,55,non_accident_exposure,High Risk
+95,Z05_ECITY,Electronic City Elevated Hwy,12.843493,77.659016,21,Clear,Dry,High,Night,Highway,6.1,Sunday,70,non_accident_exposure,High Risk
+96,Z06_MEKHRI,Mekhri Circle Underpass,12.981778,77.566916,0,Foggy,Damaged,Low,Night,Rural Road,2.1,Wednesday,30,accident_observed,High Risk
+97,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.016786,77.546506,9,Rainy,Wet,High,Morning,Highway,2.9,Thursday,55,non_accident_exposure,High Risk
+98,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.917468,77.489222,9,Rainy,Wet,High,Morning,Rural Road,1.0,Friday,90,accident_observed,High Risk
+99,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.957024,77.614108,1,Clear,Dry,High,Evening,Rural Road,6.9,Sunday,65,accident_observed,Medium Risk
+100,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.103124,77.592404,22,Rainy,Damaged,Medium,Night,Rural Road,3.7,Wednesday,75,accident_observed,High Risk
+101,Z01_SILK_BOARD,Silk Board Junction,12.918539,77.618322,17,Clear,Damaged,Low,Night,Highway,6.7,Sunday,50,non_accident_exposure,High Risk
+102,Z02_HEBBAL,Hebbal Flyover Interchange,13.018067,77.568326,1,Cloudy,Dry,Low,Morning,Rural Road,9.6,Tuesday,80,accident_observed,Low Risk
+103,Z03_KR_PURAM,KR Puram Cable Bridge,13.006465,77.685773,21,Cloudy,Dry,High,Morning,Highway,9.1,Sunday,60,accident_observed,High Risk
+104,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.954537,77.695617,25,Clear,Dry,High,Afternoon,Urban Road,9.6,Friday,45,non_accident_exposure,Medium Risk
+105,Z05_ECITY,Electronic City Elevated Hwy,12.864267,77.628614,0,Clear,Dry,High,Night,Rural Road,8.4,Friday,70,accident_observed,Medium Risk
+106,Z06_MEKHRI,Mekhri Circle Underpass,13.0107,77.587297,16,Cloudy,Damaged,Medium,Afternoon,Urban Road,8.1,Friday,40,non_accident_exposure,Medium Risk
+107,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.028063,77.541201,19,Clear,Dry,High,Evening,Highway,9.4,Wednesday,45,non_accident_exposure,High Risk
+108,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.934901,77.507374,0,Cloudy,Wet,Medium,Night,Urban Road,11.8,Thursday,50,accident_observed,Medium Risk
+109,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.971221,77.647318,20,Clear,Dry,Medium,Evening,Urban Road,10.8,Friday,65,accident_observed,Medium Risk
+110,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.101334,77.603165,22,Cloudy,Dry,Medium,Evening,Rural Road,11.6,Wednesday,65,non_accident_exposure,High Risk
+111,Z01_SILK_BOARD,Silk Board Junction,12.935807,77.600317,0,Clear,Wet,Low,Afternoon,Urban Road,11.2,Sunday,50,non_accident_exposure,Low Risk
+112,Z02_HEBBAL,Hebbal Flyover Interchange,13.031381,77.598622,32,Cloudy,Dry,High,Morning,Highway,6.0,Sunday,90,accident_observed,High Risk
+113,Z03_KR_PURAM,KR Puram Cable Bridge,12.996503,77.695276,13,Cloudy,Dry,Low,Evening,Highway,7.6,Thursday,60,non_accident_exposure,Medium Risk
+114,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.982231,77.677558,0,Rainy,Wet,Low,Night,Rural Road,2.0,Saturday,35,accident_observed,High Risk
+115,Z05_ECITY,Electronic City Elevated Hwy,12.846971,77.667235,21,Clear,Dry,High,Evening,Highway,7.6,Tuesday,80,accident_observed,High Risk
+116,Z06_MEKHRI,Mekhri Circle Underpass,13.013057,77.579718,16,Foggy,Wet,Medium,Night,Urban Road,3.0,Tuesday,70,accident_observed,High Risk
+117,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,12.999659,77.569569,0,Rainy,Damaged,High,Afternoon,Rural Road,2.1,Sunday,45,non_accident_exposure,High Risk
+118,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.913896,77.48668,15,Foggy,Damaged,High,Morning,Rural Road,1.3,Thursday,50,accident_observed,High Risk
+119,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.987776,77.644515,18,Rainy,Wet,Medium,Evening,Urban Road,3.5,Wednesday,45,accident_observed,High Risk
+120,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.0787,77.626045,0,Cloudy,Dry,High,Afternoon,Rural Road,9.5,Wednesday,75,non_accident_exposure,Medium Risk
+121,Z01_SILK_BOARD,Silk Board Junction,12.908745,77.624505,18,Cloudy,Dry,High,Afternoon,Highway,7.7,Sunday,50,non_accident_exposure,Medium Risk
+122,Z02_HEBBAL,Hebbal Flyover Interchange,13.026035,77.592735,25,Cloudy,Dry,Medium,Evening,Highway,8.1,Saturday,80,accident_observed,High Risk
+123,Z03_KR_PURAM,KR Puram Cable Bridge,13.020811,77.712777,0,Cloudy,Wet,Medium,Night,Urban Road,9.1,Tuesday,50,accident_observed,Medium Risk
+124,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.961945,77.700748,25,Clear,Dry,Medium,Morning,Urban Road,6.6,Monday,65,non_accident_exposure,Medium Risk
+125,Z05_ECITY,Electronic City Elevated Hwy,12.847776,77.660135,21,Foggy,Dry,Medium,Evening,Highway,3.3,Tuesday,70,accident_observed,High Risk
+126,Z06_MEKHRI,Mekhri Circle Underpass,12.996214,77.613126,0,Clear,Dry,High,Evening,Rural Road,11.8,Tuesday,70,accident_observed,Medium Risk
+127,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.022148,77.536431,19,Foggy,Wet,High,Evening,Highway,2.0,Wednesday,75,accident_observed,High Risk
+128,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.905648,77.479963,15,Clear,Dry,Low,Evening,Rural Road,10.9,Wednesday,80,non_accident_exposure,Medium Risk
+129,Z09_INDIRANAGAR,Indiranagar 100ft Road,13.009498,77.660893,0,Cloudy,Wet,Low,Evening,Urban Road,9.6,Thursday,65,non_accident_exposure,Medium Risk
+130,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.102306,77.590021,21,Clear,Dry,High,Evening,Rural Road,9.8,Wednesday,95,non_accident_exposure,High Risk
+131,Z01_SILK_BOARD,Silk Board Junction,12.908495,77.629409,15,Clear,Dry,High,Night,Highway,9.8,Wednesday,80,accident_observed,High Risk
+132,Z02_HEBBAL,Hebbal Flyover Interchange,13.017639,77.577204,16,Clear,Dry,Low,Afternoon,Urban Road,6.0,Thursday,70,non_accident_exposure,Low Risk
+133,Z03_KR_PURAM,KR Puram Cable Bridge,12.99748,77.693631,19,Cloudy,Dry,Medium,Morning,Highway,10.7,Sunday,60,accident_observed,Medium Risk
+134,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.962379,77.69757,25,Cloudy,Wet,Low,Afternoon,Urban Road,11.0,Thursday,65,accident_observed,Medium Risk
+135,Z05_ECITY,Electronic City Elevated Hwy,12.826814,77.636341,0,Cloudy,Dry,Medium,Evening,Urban Road,10.1,Saturday,60,accident_observed,Medium Risk
+136,Z06_MEKHRI,Mekhri Circle Underpass,13.004757,77.578898,16,Clear,Dry,Low,Afternoon,Urban Road,10.0,Saturday,60,non_accident_exposure,Low Risk
+137,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.030694,77.544739,20,Clear,Wet,Low,Night,Highway,6.1,Saturday,85,accident_observed,High Risk
+138,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.924654,77.513624,0,Cloudy,Dry,High,Afternoon,Urban Road,6.4,Tuesday,80,accident_observed,Medium Risk
+139,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.988031,77.639686,20,Foggy,Damaged,Low,Morning,Urban Road,1.8,Saturday,55,non_accident_exposure,High Risk
+140,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.103001,77.590425,21,Clear,Dry,Low,Evening,Rural Road,7.1,Wednesday,85,accident_observed,Medium Risk
+141,Z01_SILK_BOARD,Silk Board Junction,12.901529,77.60116,0,Cloudy,Dry,High,Night,Urban Road,8.7,Monday,80,accident_observed,High Risk
+142,Z02_HEBBAL,Hebbal Flyover Interchange,13.02835,77.59554,31,Rainy,Wet,Medium,Afternoon,Highway,3.9,Friday,80,accident_observed,High Risk
+143,Z03_KR_PURAM,KR Puram Cable Bridge,12.999515,77.68244,21,Rainy,Dry,Low,Afternoon,Highway,5.6,Sunday,50,accident_observed,Medium Risk
+144,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.985285,77.716934,0,Clear,Dry,Low,Night,Urban Road,6.1,Thursday,35,non_accident_exposure,Low Risk
+145,Z05_ECITY,Electronic City Elevated Hwy,12.844726,77.648643,16,Cloudy,Wet,High,Evening,Highway,6.3,Friday,60,accident_observed,High Risk
+146,Z06_MEKHRI,Mekhri Circle Underpass,13.001319,77.584916,14,Clear,Dry,Low,Afternoon,Urban Road,8.3,Friday,40,non_accident_exposure,Low Risk
+147,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.056184,77.567366,0,Foggy,Wet,Low,Night,Rural Road,0.7,Saturday,55,non_accident_exposure,High Risk
+148,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.906526,77.488487,15,Cloudy,Damaged,High,Night,Rural Road,8.5,Sunday,70,accident_observed,High Risk
+149,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.97488,77.639325,22,Cloudy,Damaged,Medium,Night,Urban Road,7.5,Thursday,30,accident_observed,High Risk
+150,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.068812,77.611412,1,Cloudy,Dry,High,Evening,Urban Road,7.9,Monday,55,non_accident_exposure,Medium Risk
+151,Z01_SILK_BOARD,Silk Board Junction,12.920101,77.627386,18,Cloudy,Dry,Medium,Morning,Highway,7.5,Friday,70,accident_observed,Medium Risk
+152,Z02_HEBBAL,Hebbal Flyover Interchange,13.034181,77.594145,32,Rainy,Damaged,Low,Evening,Highway,4.9,Monday,100,accident_observed,High Risk
+153,Z03_KR_PURAM,KR Puram Cable Bridge,12.970528,77.705415,16,Cloudy,Dry,Low,Morning,Rural Road,11.2,Monday,70,non_accident_exposure,Medium Risk
+154,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.958364,77.69715,25,Clear,Dry,Medium,Morning,Urban Road,12.0,Tuesday,65,accident_observed,Medium Risk
+155,Z05_ECITY,Electronic City Elevated Hwy,12.842893,77.662005,21,Clear,Dry,Medium,Evening,Highway,6.3,Monday,90,accident_observed,High Risk
+156,Z06_MEKHRI,Mekhri Circle Underpass,12.988524,77.560206,0,Foggy,Dry,High,Afternoon,Urban Road,2.3,Monday,50,accident_observed,High Risk
+157,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.022941,77.552085,12,Clear,Dry,Medium,Afternoon,Highway,8.5,Wednesday,65,accident_observed,Medium Risk
+158,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.907423,77.490389,15,Cloudy,Dry,Low,Afternoon,Rural Road,6.9,Tuesday,70,accident_observed,Medium Risk
+159,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.96149,77.621668,0,Foggy,Dry,Medium,Morning,Rural Road,3.0,Saturday,30,accident_observed,Medium Risk
+160,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.10654,77.596062,21,Rainy,Wet,High,Afternoon,Rural Road,4.0,Saturday,55,accident_observed,High Risk
+161,Z01_SILK_BOARD,Silk Board Junction,12.923289,77.620055,17,Clear,Dry,High,Evening,Highway,7.2,Monday,70,accident_observed,High Risk
+162,Z02_HEBBAL,Hebbal Flyover Interchange,13.062071,77.626693,1,Clear,Damaged,Low,Night,Urban Road,9.9,Wednesday,90,non_accident_exposure,Medium Risk
+163,Z03_KR_PURAM,KR Puram Cable Bridge,12.997736,77.683804,21,Rainy,Wet,Low,Morning,Highway,6.1,Tuesday,90,accident_observed,High Risk
+164,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.965106,77.709396,23,Clear,Dry,High,Evening,Urban Road,12.0,Sunday,35,non_accident_exposure,Medium Risk
+165,Z05_ECITY,Electronic City Elevated Hwy,12.875337,77.62915,0,Cloudy,Dry,Medium,Afternoon,Urban Road,8.1,Saturday,90,non_accident_exposure,Low Risk
+166,Z06_MEKHRI,Mekhri Circle Underpass,13.010625,77.58128,16,Rainy,Wet,High,Evening,Urban Road,2.7,Thursday,70,accident_observed,High Risk
+167,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.024327,77.534965,19,Foggy,Dry,High,Afternoon,Highway,0.8,Thursday,55,accident_observed,High Risk
+168,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.883625,77.46467,0,Cloudy,Dry,Medium,Night,Rural Road,6.2,Wednesday,80,non_accident_exposure,Medium Risk
+169,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.981809,77.633753,21,Foggy,Dry,Low,Afternoon,Urban Road,1.0,Monday,65,accident_observed,High Risk
+170,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.09567,77.593023,22,Clear,Dry,Low,Night,Rural Road,10.7,Saturday,75,accident_observed,Medium Risk
+171,Z01_SILK_BOARD,Silk Board Junction,12.941055,77.606016,2,Clear,Dry,Medium,Night,Urban Road,11.8,Saturday,50,non_accident_exposure,Low Risk
+172,Z02_HEBBAL,Hebbal Flyover Interchange,13.033768,77.608005,24,Rainy,Wet,Low,Night,Highway,3.5,Thursday,60,accident_observed,High Risk
+173,Z03_KR_PURAM,KR Puram Cable Bridge,13.005152,77.676662,20,Rainy,Damaged,High,Morning,Highway,4.1,Friday,50,accident_observed,High Risk
+174,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.935282,77.732825,0,Clear,Dry,Low,Afternoon,Rural Road,10.6,Thursday,65,non_accident_exposure,Low Risk
+175,Z05_ECITY,Electronic City Elevated Hwy,12.845869,77.655736,21,Clear,Dry,High,Afternoon,Highway,11.5,Thursday,90,accident_observed,High Risk
+176,Z06_MEKHRI,Mekhri Circle Underpass,13.015188,77.57348,13,Rainy,Wet,Low,Afternoon,Urban Road,2.8,Thursday,70,non_accident_exposure,High Risk
+177,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,12.998497,77.521649,1,Foggy,Damaged,High,Morning,Urban Road,2.9,Monday,75,accident_observed,High Risk
+178,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.906367,77.480635,15,Foggy,Dry,Low,Afternoon,Rural Road,2.1,Wednesday,90,non_accident_exposure,High Risk
+179,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.980527,77.638315,22,Clear,Wet,Medium,Evening,Urban Road,6.3,Saturday,55,non_accident_exposure,Medium Risk
+180,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.08564,77.611508,1,Rainy,Wet,High,Night,Urban Road,5.4,Tuesday,95,accident_observed,High Risk
+181,Z01_SILK_BOARD,Silk Board Junction,12.912009,77.625502,18,Foggy,Dry,Medium,Afternoon,Highway,3.1,Monday,50,accident_observed,High Risk
+182,Z02_HEBBAL,Hebbal Flyover Interchange,13.042224,77.601952,31,Cloudy,Dry,Low,Morning,Highway,11.5,Thursday,70,accident_observed,Medium Risk
+183,Z03_KR_PURAM,KR Puram Cable Bridge,13.026589,77.653073,1,Foggy,Wet,Medium,Evening,Rural Road,0.5,Thursday,50,accident_observed,High Risk
+184,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.948525,77.698341,19,Cloudy,Dry,Low,Afternoon,Urban Road,8.5,Friday,35,accident_observed,Low Risk
+185,Z05_ECITY,Electronic City Elevated Hwy,12.844216,77.652518,21,Cloudy,Dry,High,Evening,Highway,10.1,Thursday,100,accident_observed,High Risk
+186,Z06_MEKHRI,Mekhri Circle Underpass,13.042461,77.607335,20,Foggy,Wet,High,Afternoon,Rural Road,1.0,Tuesday,30,accident_observed,High Risk
+187,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.01892,77.543049,17,Foggy,Dry,Medium,Night,Highway,2.3,Monday,65,accident_observed,High Risk
+188,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.916172,77.47746,13,Clear,Dry,High,Evening,Rural Road,7.8,Sunday,50,accident_observed,Medium Risk
+189,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.999203,77.611655,0,Clear,Damaged,Medium,Night,Urban Road,11.5,Saturday,35,non_accident_exposure,Medium Risk
+190,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.101596,77.591464,22,Cloudy,Dry,High,Evening,Rural Road,10.5,Friday,75,accident_observed,High Risk
+191,Z01_SILK_BOARD,Silk Board Junction,12.924869,77.624647,18,Clear,Damaged,Low,Afternoon,Highway,10.8,Wednesday,40,non_accident_exposure,Medium Risk
+192,Z02_HEBBAL,Hebbal Flyover Interchange,13.011093,77.615185,0,Clear,Wet,Medium,Morning,Rural Road,7.8,Thursday,60,non_accident_exposure,Medium Risk
+193,Z03_KR_PURAM,KR Puram Cable Bridge,13.001668,77.690513,21,Cloudy,Dry,Low,Evening,Highway,7.8,Sunday,50,non_accident_exposure,Medium Risk
+194,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.94712,77.707337,14,Rainy,Wet,High,Evening,Urban Road,6.1,Sunday,55,accident_observed,High Risk
+195,Z05_ECITY,Electronic City Elevated Hwy,12.816224,77.641712,0,Clear,Dry,Low,Morning,Rural Road,11.2,Monday,100,non_accident_exposure,Low Risk
+196,Z06_MEKHRI,Mekhri Circle Underpass,13.00813,77.590977,16,Foggy,Dry,High,Afternoon,Urban Road,2.8,Wednesday,40,accident_observed,High Risk
+197,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.027696,77.545655,19,Rainy,Wet,Medium,Morning,Highway,1.8,Monday,85,accident_observed,High Risk
+198,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.927708,77.507559,0,Clear,Dry,High,Night,Urban Road,11.4,Tuesday,50,non_accident_exposure,Medium Risk
+199,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.977226,77.638477,22,Clear,Dry,High,Night,Urban Road,7.1,Friday,45,accident_observed,High Risk
+200,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.110073,77.593061,18,Cloudy,Wet,Low,Morning,Rural Road,8.8,Sunday,85,accident_observed,Medium Risk
+201,Z01_SILK_BOARD,Silk Board Junction,12.944336,77.646799,0,Cloudy,Dry,Medium,Evening,Rural Road,11.4,Tuesday,60,non_accident_exposure,Medium Risk
+202,Z02_HEBBAL,Hebbal Flyover Interchange,13.024756,77.603134,15,Clear,Dry,Medium,Afternoon,Highway,7.0,Friday,60,accident_observed,Medium Risk
+203,Z03_KR_PURAM,KR Puram Cable Bridge,13.000618,77.681949,21,Rainy,Dry,Medium,Night,Highway,2.7,Friday,80,accident_observed,High Risk
+204,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.980625,77.71964,0,Foggy,Wet,High,Evening,Urban Road,3.4,Tuesday,35,accident_observed,High Risk
+205,Z05_ECITY,Electronic City Elevated Hwy,12.842718,77.650027,19,Clear,Dry,Low,Night,Highway,8.0,Tuesday,80,accident_observed,Medium Risk
+206,Z06_MEKHRI,Mekhri Circle Underpass,13.011128,77.587201,16,Clear,Dry,Low,Afternoon,Urban Road,10.0,Sunday,40,non_accident_exposure,Low Risk
+207,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.00063,77.518199,0,Clear,Dry,Low,Evening,Rural Road,8.7,Friday,65,non_accident_exposure,Low Risk
+208,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.901769,77.497219,5,Rainy,Wet,Low,Evening,Rural Road,3.8,Monday,70,non_accident_exposure,High Risk
+209,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.978621,77.640755,22,Rainy,Damaged,Medium,Morning,Urban Road,1.6,Tuesday,55,accident_observed,High Risk
+210,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.122603,77.620567,0,Foggy,Wet,Medium,Evening,Rural Road,1.0,Tuesday,75,non_accident_exposure,High Risk
+211,Z01_SILK_BOARD,Silk Board Junction,12.916278,77.621211,18,Clear,Dry,Medium,Night,Highway,10.3,Tuesday,40,non_accident_exposure,Medium Risk
+212,Z02_HEBBAL,Hebbal Flyover Interchange,13.043362,77.603654,27,Cloudy,Dry,Medium,Night,Highway,8.7,Thursday,80,accident_observed,High Risk
+213,Z03_KR_PURAM,KR Puram Cable Bridge,13.026478,77.713896,0,Clear,Dry,High,Evening,Urban Road,8.5,Monday,90,non_accident_exposure,Medium Risk
+214,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.959653,77.703282,25,Foggy,Wet,Medium,Night,Urban Road,3.1,Friday,35,accident_observed,High Risk
+215,Z05_ECITY,Electronic City Elevated Hwy,12.842022,77.657569,21,Foggy,Wet,High,Evening,Highway,2.5,Friday,60,accident_observed,High Risk
+216,Z06_MEKHRI,Mekhri Circle Underpass,13.035415,77.608257,24,Clear,Dry,Medium,Evening,Urban Road,11.9,Monday,70,non_accident_exposure,Medium Risk
+217,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.027479,77.53389,19,Clear,Dry,Low,Evening,Highway,7.0,Sunday,85,accident_observed,Medium Risk
+218,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.909181,77.491325,15,Clear,Dry,Medium,Morning,Rural Road,7.7,Saturday,50,non_accident_exposure,Medium Risk
+219,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.952194,77.669533,0,Clear,Dry,High,Morning,Rural Road,8.9,Monday,35,non_accident_exposure,Low Risk
+220,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.09493,77.596398,22,Rainy,Wet,Low,Afternoon,Rural Road,5.0,Friday,75,accident_observed,High Risk
+221,Z01_SILK_BOARD,Silk Board Junction,12.916781,77.633936,16,Clear,Dry,Medium,Afternoon,Highway,8.9,Thursday,70,non_accident_exposure,Medium Risk
+222,Z02_HEBBAL,Hebbal Flyover Interchange,13.015891,77.618494,0,Clear,Dry,Low,Evening,Rural Road,11.7,Friday,80,non_accident_exposure,Low Risk
+223,Z03_KR_PURAM,KR Puram Cable Bridge,13.000932,77.686987,21,Foggy,Wet,High,Afternoon,Highway,2.8,Saturday,90,accident_observed,High Risk
+224,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.952492,77.705864,25,Clear,Dry,Medium,Morning,Urban Road,6.4,Friday,35,non_accident_exposure,Medium Risk
+225,Z05_ECITY,Electronic City Elevated Hwy,12.86393,77.679482,0,Clear,Dry,High,Afternoon,Urban Road,6.3,Saturday,60,accident_observed,Medium Risk
+226,Z06_MEKHRI,Mekhri Circle Underpass,13.01557,77.584191,16,Cloudy,Dry,Low,Evening,Urban Road,6.7,Wednesday,60,non_accident_exposure,Medium Risk
+227,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.033874,77.543669,20,Cloudy,Wet,High,Evening,Highway,10.2,Wednesday,55,accident_observed,High Risk
+228,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.928755,77.46341,0,Cloudy,Dry,Low,Night,Urban Road,6.4,Saturday,80,accident_observed,Medium Risk
+229,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.972746,77.639324,22,Foggy,Dry,Medium,Morning,Urban Road,1.8,Monday,30,accident_observed,High Risk
+230,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.104497,77.602709,22,Foggy,Dry,Medium,Evening,Rural Road,0.5,Tuesday,75,non_accident_exposure,High Risk
+231,Z01_SILK_BOARD,Silk Board Junction,12.893938,77.646928,0,Rainy,Wet,Low,Afternoon,Urban Road,5.5,Thursday,70,non_accident_exposure,Medium Risk
+232,Z02_HEBBAL,Hebbal Flyover Interchange,13.040499,77.594662,32,Clear,Damaged,Medium,Evening,Highway,9.9,Monday,90,accident_observed,High Risk
+233,Z03_KR_PURAM,KR Puram Cable Bridge,13.000279,77.68809,21,Rainy,Damaged,Medium,Night,Highway,4.6,Monday,70,accident_observed,High Risk
+234,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.941721,77.685669,0,Cloudy,Dry,High,Evening,Rural Road,8.3,Friday,65,non_accident_exposure,Medium Risk
+235,Z05_ECITY,Electronic City Elevated Hwy,12.850181,77.660716,21,Clear,Wet,Low,Night,Highway,8.4,Saturday,100,non_accident_exposure,High Risk
+236,Z06_MEKHRI,Mekhri Circle Underpass,13.017528,77.586458,16,Foggy,Wet,Low,Afternoon,Urban Road,3.2,Saturday,40,accident_observed,High Risk
+237,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,12.998121,77.518145,1,Clear,Dry,Low,Morning,Rural Road,10.9,Friday,85,non_accident_exposure,Low Risk
+238,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.917867,77.488685,8,Foggy,Wet,High,Afternoon,Rural Road,3.4,Wednesday,60,accident_observed,High Risk
+239,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.974254,77.638055,22,Clear,Dry,High,Evening,Urban Road,8.5,Friday,35,accident_observed,Medium Risk
+240,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.072252,77.62452,1,Clear,Dry,Low,Morning,Rural Road,6.0,Thursday,85,non_accident_exposure,Low Risk
+241,Z01_SILK_BOARD,Silk Board Junction,12.919838,77.631364,18,Rainy,Wet,High,Morning,Highway,6.2,Friday,50,accident_observed,High Risk
+242,Z02_HEBBAL,Hebbal Flyover Interchange,13.028391,77.599153,31,Rainy,Wet,High,Morning,Highway,2.1,Friday,80,non_accident_exposure,High Risk
+243,Z03_KR_PURAM,KR Puram Cable Bridge,12.978308,77.664801,2,Clear,Wet,Medium,Night,Urban Road,10.1,Tuesday,50,accident_observed,Medium Risk
+244,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.960843,77.701034,25,Cloudy,Dry,Low,Afternoon,Urban Road,6.6,Tuesday,35,non_accident_exposure,Medium Risk
+245,Z05_ECITY,Electronic City Elevated Hwy,12.853909,77.667982,12,Foggy,Wet,Low,Evening,Highway,1.4,Tuesday,60,accident_observed,High Risk
+246,Z06_MEKHRI,Mekhri Circle Underpass,12.990316,77.56725,0,Rainy,Dry,Low,Night,Urban Road,3.4,Thursday,50,accident_observed,Medium Risk
+247,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.027034,77.533262,19,Cloudy,Dry,High,Morning,Highway,6.8,Wednesday,55,accident_observed,High Risk
+248,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.912057,77.483052,15,Clear,Dry,High,Afternoon,Rural Road,10.8,Friday,90,non_accident_exposure,Medium Risk
+249,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.956401,77.670457,0,Clear,Dry,Low,Night,Urban Road,8.8,Tuesday,45,non_accident_exposure,Low Risk
+250,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.102266,77.607788,18,Cloudy,Dry,Medium,Morning,Rural Road,6.3,Thursday,95,accident_observed,Medium Risk
+251,Z01_SILK_BOARD,Silk Board Junction,12.920813,77.615896,17,Clear,Dry,Low,Night,Highway,6.5,Tuesday,50,non_accident_exposure,Medium Risk
+252,Z02_HEBBAL,Hebbal Flyover Interchange,13.012644,77.614751,0,Rainy,Wet,Medium,Night,Urban Road,4.2,Sunday,90,accident_observed,High Risk
+253,Z03_KR_PURAM,KR Puram Cable Bridge,13.006541,77.678923,21,Foggy,Dry,Medium,Evening,Highway,2.3,Friday,50,accident_observed,High Risk
+254,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.967905,77.695627,21,Clear,Dry,Medium,Morning,Urban Road,9.7,Friday,55,non_accident_exposure,Low Risk
+255,Z05_ECITY,Electronic City Elevated Hwy,12.82369,77.685725,0,Clear,Dry,Low,Afternoon,Urban Road,9.4,Wednesday,70,non_accident_exposure,Low Risk
+256,Z06_MEKHRI,Mekhri Circle Underpass,13.009738,77.583659,16,Foggy,Damaged,Medium,Evening,Urban Road,2.8,Wednesday,70,accident_observed,High Risk
+257,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.028162,77.542861,19,Clear,Dry,Low,Night,Highway,9.2,Saturday,85,accident_observed,Medium Risk
+258,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.936698,77.464598,0,Cloudy,Dry,Low,Evening,Urban Road,8.3,Monday,60,non_accident_exposure,Low Risk
+259,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.976297,77.634711,22,Cloudy,Dry,Medium,Night,Urban Road,9.8,Saturday,65,accident_observed,High Risk
+260,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.098107,77.596212,22,Clear,Dry,High,Evening,Rural Road,10.8,Thursday,95,accident_observed,High Risk
+261,Z01_SILK_BOARD,Silk Board Junction,12.940965,77.646586,0,Rainy,Damaged,Medium,Afternoon,Rural Road,2.7,Wednesday,60,accident_observed,High Risk
+262,Z02_HEBBAL,Hebbal Flyover Interchange,13.034101,77.593809,32,Cloudy,Dry,Low,Afternoon,Highway,7.7,Tuesday,70,accident_observed,Medium Risk
+263,Z03_KR_PURAM,KR Puram Cable Bridge,13.008385,77.684219,21,Rainy,Wet,High,Morning,Highway,2.1,Saturday,70,accident_observed,High Risk
+264,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.935028,77.670453,0,Rainy,Wet,Medium,Evening,Urban Road,1.8,Monday,75,non_accident_exposure,High Risk
+265,Z05_ECITY,Electronic City Elevated Hwy,12.840997,77.667702,21,Rainy,Wet,High,Afternoon,Highway,6.2,Sunday,100,accident_observed,High Risk
+266,Z06_MEKHRI,Mekhri Circle Underpass,12.99938,77.58828,8,Clear,Dry,Low,Night,Urban Road,6.7,Friday,40,non_accident_exposure,Medium Risk
+267,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.007952,77.515982,0,Clear,Damaged,Low,Morning,Rural Road,7.7,Saturday,45,non_accident_exposure,Medium Risk
+268,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.907267,77.477552,15,Clear,Dry,High,Night,Rural Road,8.4,Wednesday,80,accident_observed,High Risk
+269,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.977295,77.645797,23,Cloudy,Damaged,High,Night,Urban Road,6.5,Saturday,55,non_accident_exposure,High Risk
+270,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.128086,77.613673,0,Rainy,Dry,Medium,Evening,Urban Road,2.1,Friday,85,accident_observed,High Risk
+271,Z01_SILK_BOARD,Silk Board Junction,12.907426,77.630369,13,Rainy,Wet,Low,Afternoon,Highway,4.9,Tuesday,70,non_accident_exposure,High Risk
+272,Z02_HEBBAL,Hebbal Flyover Interchange,13.041993,77.594659,32,Rainy,Wet,Low,Afternoon,Highway,2.2,Wednesday,80,non_accident_exposure,High Risk
+273,Z03_KR_PURAM,KR Puram Cable Bridge,13.018311,77.706592,0,Rainy,Wet,Low,Evening,Rural Road,2.3,Monday,90,accident_observed,High Risk
+274,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.951848,77.706336,24,Rainy,Wet,High,Morning,Urban Road,1.7,Sunday,55,accident_observed,High Risk
+275,Z05_ECITY,Electronic City Elevated Hwy,12.849705,77.661935,21,Cloudy,Dry,Medium,Evening,Highway,7.0,Thursday,80,accident_observed,High Risk
+276,Z06_MEKHRI,Mekhri Circle Underpass,12.987964,77.5555,0,Rainy,Wet,Medium,Evening,Rural Road,2.8,Saturday,50,accident_observed,High Risk
+277,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.019528,77.535964,16,Clear,Dry,Medium,Night,Highway,8.2,Wednesday,55,accident_observed,Medium Risk
+278,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.910012,77.487226,15,Foggy,Damaged,High,Morning,Rural Road,2.0,Thursday,80,non_accident_exposure,High Risk
+279,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.94948,77.617648,1,Clear,Dry,High,Evening,Urban Road,10.9,Saturday,45,accident_observed,Medium Risk
+280,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.102515,77.598196,22,Clear,Dry,Low,Night,Rural Road,6.8,Saturday,55,accident_observed,Medium Risk
+281,Z01_SILK_BOARD,Silk Board Junction,12.91913,77.614655,17,Clear,Dry,High,Morning,Highway,10.8,Thursday,40,accident_observed,Medium Risk
+282,Z02_HEBBAL,Hebbal Flyover Interchange,13.007973,77.566358,1,Clear,Damaged,Medium,Morning,Urban Road,7.1,Tuesday,80,non_accident_exposure,Medium Risk
+283,Z03_KR_PURAM,KR Puram Cable Bridge,12.999323,77.687158,21,Rainy,Wet,High,Morning,Highway,2.3,Monday,90,accident_observed,High Risk
+284,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.952376,77.704392,25,Foggy,Dry,Low,Night,Urban Road,2.6,Wednesday,75,accident_observed,High Risk
+285,Z05_ECITY,Electronic City Elevated Hwy,12.827126,77.691882,0,Rainy,Wet,Medium,Morning,Rural Road,3.2,Monday,100,accident_observed,High Risk
+286,Z06_MEKHRI,Mekhri Circle Underpass,13.018728,77.582017,16,Clear,Dry,High,Evening,Urban Road,7.7,Saturday,60,accident_observed,Medium Risk
+287,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.015193,77.549667,4,Rainy,Damaged,Medium,Evening,Highway,5.9,Tuesday,45,accident_observed,High Risk
+288,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.931985,77.465773,0,Rainy,Wet,High,Afternoon,Urban Road,6.4,Wednesday,60,accident_observed,High Risk
+289,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.96449,77.631352,2,Clear,Damaged,Medium,Evening,Urban Road,10.4,Sunday,55,non_accident_exposure,Medium Risk
+290,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.107107,77.602863,20,Clear,Dry,Medium,Night,Rural Road,6.7,Tuesday,65,accident_observed,High Risk
+291,Z01_SILK_BOARD,Silk Board Junction,12.888585,77.650328,0,Cloudy,Dry,Low,Evening,Urban Road,10.1,Sunday,40,non_accident_exposure,Low Risk
+292,Z02_HEBBAL,Hebbal Flyover Interchange,13.03015,77.592519,31,Rainy,Wet,High,Morning,Highway,4.0,Sunday,60,non_accident_exposure,High Risk
+293,Z03_KR_PURAM,KR Puram Cable Bridge,13.003221,77.682605,21,Rainy,Damaged,Low,Morning,Highway,3.4,Tuesday,90,non_accident_exposure,High Risk
+294,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.935745,77.680788,0,Rainy,Wet,Medium,Night,Rural Road,4.1,Friday,45,accident_observed,High Risk
+295,Z05_ECITY,Electronic City Elevated Hwy,12.840213,77.664253,21,Cloudy,Dry,Medium,Evening,Highway,8.1,Monday,60,accident_observed,High Risk
+296,Z06_MEKHRI,Mekhri Circle Underpass,13.010149,77.586162,16,Cloudy,Dry,Medium,Evening,Urban Road,8.3,Wednesday,60,accident_observed,Medium Risk
+297,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.009291,77.565973,1,Cloudy,Dry,Medium,Afternoon,Urban Road,7.8,Friday,65,non_accident_exposure,Medium Risk
+298,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.909974,77.477073,15,Clear,Dry,Medium,Night,Rural Road,6.1,Friday,80,accident_observed,High Risk
+299,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.983604,77.644469,22,Foggy,Dry,High,Evening,Urban Road,1.9,Tuesday,65,accident_observed,High Risk
+300,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.071414,77.576415,0,Clear,Damaged,Low,Morning,Urban Road,8.4,Friday,75,accident_observed,Medium Risk
+301,Z01_SILK_BOARD,Silk Board Junction,12.911512,77.621056,18,Rainy,Wet,Medium,Evening,Highway,1.4,Thursday,80,accident_observed,High Risk
+302,Z02_HEBBAL,Hebbal Flyover Interchange,13.041044,77.588831,30,Rainy,Damaged,High,Afternoon,Highway,4.5,Friday,90,accident_observed,High Risk
+303,Z03_KR_PURAM,KR Puram Cable Bridge,13.020755,77.715389,0,Foggy,Dry,Medium,Afternoon,Urban Road,1.0,Tuesday,70,non_accident_exposure,High Risk
+304,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.954408,77.707713,24,Cloudy,Dry,Low,Evening,Urban Road,7.7,Saturday,75,accident_observed,Medium Risk
+305,Z05_ECITY,Electronic City Elevated Hwy,12.845427,77.663327,21,Clear,Wet,Medium,Night,Highway,7.9,Thursday,60,accident_observed,High Risk
+306,Z06_MEKHRI,Mekhri Circle Underpass,13.037897,77.557547,1,Clear,Wet,Low,Morning,Rural Road,10.7,Friday,50,non_accident_exposure,Low Risk
+307,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.033061,77.537611,19,Clear,Dry,High,Afternoon,Highway,6.5,Tuesday,45,accident_observed,Medium Risk
+308,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.905306,77.479079,15,Cloudy,Dry,Low,Afternoon,Rural Road,9.0,Friday,50,non_accident_exposure,Low Risk
+309,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.998998,77.669499,6,Foggy,Damaged,Low,Afternoon,Urban Road,1.1,Wednesday,55,accident_observed,High Risk
+310,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.106669,77.587958,17,Clear,Dry,Low,Evening,Rural Road,8.8,Sunday,65,accident_observed,Medium Risk
+311,Z01_SILK_BOARD,Silk Board Junction,12.915515,77.613828,14,Clear,Damaged,High,Morning,Highway,9.6,Saturday,50,accident_observed,High Risk
+312,Z02_HEBBAL,Hebbal Flyover Interchange,13.066154,77.572907,0,Clear,Dry,Medium,Evening,Rural Road,6.0,Monday,70,accident_observed,Medium Risk
+313,Z03_KR_PURAM,KR Puram Cable Bridge,13.003263,77.681988,21,Rainy,Wet,High,Night,Highway,5.5,Sunday,50,accident_observed,High Risk
+314,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.961322,77.692124,24,Cloudy,Dry,Low,Afternoon,Urban Road,8.5,Saturday,55,non_accident_exposure,Low Risk
+315,Z05_ECITY,Electronic City Elevated Hwy,12.867355,77.682905,0,Clear,Dry,High,Night,Urban Road,9.8,Monday,90,non_accident_exposure,Medium Risk
+316,Z06_MEKHRI,Mekhri Circle Underpass,13.016168,77.586698,16,Foggy,Damaged,Low,Night,Urban Road,2.4,Sunday,50,accident_observed,High Risk
+317,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.030562,77.538798,19,Clear,Dry,Medium,Afternoon,Highway,8.0,Monday,75,accident_observed,Medium Risk
+318,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.892748,77.452107,0,Foggy,Wet,Medium,Afternoon,Rural Road,3.2,Saturday,60,accident_observed,High Risk
+319,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.972906,77.635769,22,Clear,Damaged,High,Morning,Urban Road,7.0,Monday,65,accident_observed,High Risk
+320,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.105598,77.595024,21,Foggy,Dry,Medium,Evening,Rural Road,3.1,Saturday,85,accident_observed,High Risk
+321,Z01_SILK_BOARD,Silk Board Junction,12.947258,77.591881,1,Clear,Dry,Medium,Afternoon,Urban Road,8.5,Wednesday,60,non_accident_exposure,Low Risk
+322,Z02_HEBBAL,Hebbal Flyover Interchange,13.041798,77.590113,30,Clear,Dry,High,Night,Highway,11.2,Saturday,70,accident_observed,High Risk
+323,Z03_KR_PURAM,KR Puram Cable Bridge,12.998883,77.675827,18,Clear,Dry,Medium,Afternoon,Highway,6.4,Thursday,70,non_accident_exposure,Medium Risk
+324,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.944009,77.721243,0,Rainy,Wet,High,Morning,Urban Road,6.3,Wednesday,45,accident_observed,High Risk
+325,Z05_ECITY,Electronic City Elevated Hwy,12.855416,77.655418,17,Clear,Dry,Low,Evening,Highway,9.2,Monday,80,non_accident_exposure,Medium Risk
+326,Z06_MEKHRI,Mekhri Circle Underpass,13.012488,77.588138,16,Cloudy,Dry,High,Evening,Urban Road,11.3,Friday,50,non_accident_exposure,Medium Risk
+327,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.008136,77.568882,5,Clear,Damaged,Medium,Morning,Urban Road,9.9,Tuesday,45,accident_observed,Medium Risk
+328,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.909575,77.481191,15,Cloudy,Damaged,Medium,Night,Rural Road,6.2,Thursday,80,accident_observed,High Risk
+329,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.977812,77.637742,22,Clear,Dry,Low,Evening,Urban Road,7.7,Friday,65,accident_observed,Medium Risk
+330,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.078621,77.577115,0,Rainy,Dry,Medium,Morning,Rural Road,2.8,Wednesday,95,non_accident_exposure,High Risk
+331,Z01_SILK_BOARD,Silk Board Junction,12.921522,77.626806,18,Clear,Dry,Medium,Night,Highway,10.2,Saturday,60,non_accident_exposure,Medium Risk
+332,Z02_HEBBAL,Hebbal Flyover Interchange,13.035469,77.589493,31,Clear,Wet,High,Afternoon,Highway,10.4,Tuesday,60,non_accident_exposure,High Risk
+333,Z03_KR_PURAM,KR Puram Cable Bridge,13.021694,77.656855,1,Rainy,Wet,Medium,Afternoon,Urban Road,1.5,Sunday,80,accident_observed,High Risk
+334,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.964818,77.70193,25,Foggy,Wet,Medium,Night,Urban Road,0.8,Saturday,55,non_accident_exposure,High Risk
+335,Z05_ECITY,Electronic City Elevated Hwy,12.841072,77.657059,21,Clear,Dry,Medium,Night,Highway,7.2,Thursday,80,accident_observed,High Risk
+336,Z06_MEKHRI,Mekhri Circle Underpass,13.037136,77.609222,17,Clear,Dry,High,Afternoon,Urban Road,11.8,Thursday,70,non_accident_exposure,Medium Risk
+337,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.023996,77.540196,19,Rainy,Damaged,Low,Afternoon,Highway,3.6,Saturday,65,accident_observed,High Risk
+338,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.902484,77.484897,15,Clear,Dry,Low,Night,Rural Road,8.5,Saturday,90,non_accident_exposure,Medium Risk
+339,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.997733,77.612733,0,Clear,Wet,Low,Night,Urban Road,8.8,Monday,55,non_accident_exposure,Medium Risk
+340,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.097467,77.588433,21,Foggy,Dry,Low,Afternoon,Rural Road,3.4,Tuesday,55,accident_observed,High Risk
+341,Z01_SILK_BOARD,Silk Board Junction,12.908854,77.617022,13,Clear,Dry,Low,Morning,Highway,6.0,Tuesday,70,non_accident_exposure,Low Risk
+342,Z02_HEBBAL,Hebbal Flyover Interchange,13.055948,77.623741,0,Cloudy,Dry,Low,Afternoon,Urban Road,10.8,Monday,70,accident_observed,Low Risk
+343,Z03_KR_PURAM,KR Puram Cable Bridge,13.015729,77.685955,5,Cloudy,Dry,High,Afternoon,Highway,9.9,Thursday,90,non_accident_exposure,Medium Risk
+344,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.963437,77.69996,25,Clear,Dry,Medium,Night,Urban Road,10.2,Monday,65,non_accident_exposure,Medium Risk
+345,Z05_ECITY,Electronic City Elevated Hwy,12.825188,77.676066,0,Clear,Dry,Medium,Night,Rural Road,10.3,Monday,90,non_accident_exposure,Medium Risk
+346,Z06_MEKHRI,Mekhri Circle Underpass,13.015591,77.594462,12,Cloudy,Dry,Low,Night,Urban Road,6.4,Friday,50,non_accident_exposure,Medium Risk
+347,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.02761,77.548801,18,Cloudy,Dry,High,Evening,Highway,9.7,Thursday,75,accident_observed,High Risk
+348,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.930548,77.45781,0,Foggy,Damaged,High,Night,Urban Road,3.0,Wednesday,80,non_accident_exposure,High Risk
+349,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.982501,77.633671,21,Foggy,Damaged,Low,Afternoon,Urban Road,2.9,Wednesday,30,accident_observed,High Risk
+350,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.098192,77.594303,22,Rainy,Damaged,Low,Morning,Rural Road,2.7,Monday,75,non_accident_exposure,High Risk
+351,Z01_SILK_BOARD,Silk Board Junction,12.944208,77.594725,1,Cloudy,Dry,Medium,Morning,Urban Road,6.4,Monday,80,accident_observed,Medium Risk
+352,Z02_HEBBAL,Hebbal Flyover Interchange,13.039991,77.595956,32,Cloudy,Dry,High,Morning,Highway,6.9,Saturday,60,non_accident_exposure,High Risk
+353,Z03_KR_PURAM,KR Puram Cable Bridge,12.995579,77.686815,21,Cloudy,Dry,High,Morning,Highway,6.6,Sunday,90,accident_observed,High Risk
+354,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.928613,77.673718,0,Foggy,Damaged,Low,Afternoon,Rural Road,1.9,Wednesday,45,accident_observed,High Risk
+355,Z05_ECITY,Electronic City Elevated Hwy,12.849529,77.674081,8,Cloudy,Dry,Medium,Evening,Highway,11.0,Wednesday,100,non_accident_exposure,Medium Risk
+356,Z06_MEKHRI,Mekhri Circle Underpass,13.015507,77.576829,16,Clear,Wet,Low,Afternoon,Urban Road,9.2,Sunday,60,accident_observed,Medium Risk
+357,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.058767,77.571944,0,Rainy,Wet,High,Morning,Urban Road,4.9,Wednesday,65,accident_observed,High Risk
+358,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.913582,77.481615,15,Cloudy,Dry,High,Evening,Rural Road,9.4,Thursday,80,non_accident_exposure,High Risk
+359,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.974996,77.630145,17,Foggy,Wet,Medium,Afternoon,Urban Road,1.5,Saturday,55,accident_observed,High Risk
+360,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.127557,77.624482,0,Cloudy,Dry,Medium,Afternoon,Rural Road,9.2,Tuesday,55,non_accident_exposure,Low Risk
+361,Z01_SILK_BOARD,Silk Board Junction,12.915786,77.628441,18,Foggy,Dry,High,Evening,Highway,3.2,Tuesday,60,accident_observed,High Risk
+362,Z02_HEBBAL,Hebbal Flyover Interchange,13.019773,77.601942,3,Foggy,Wet,High,Morning,Highway,0.5,Thursday,80,accident_observed,High Risk
+363,Z03_KR_PURAM,KR Puram Cable Bridge,12.978496,77.655808,9,Cloudy,Dry,High,Afternoon,Rural Road,11.4,Wednesday,70,non_accident_exposure,Medium Risk
+364,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.950341,77.704515,24,Foggy,Dry,Low,Evening,Urban Road,2.0,Thursday,35,accident_observed,High Risk
+365,Z05_ECITY,Electronic City Elevated Hwy,12.840138,77.662751,21,Clear,Dry,Low,Night,Highway,6.8,Monday,80,accident_observed,High Risk
+366,Z06_MEKHRI,Mekhri Circle Underpass,13.041524,77.60932,15,Cloudy,Dry,High,Night,Urban Road,11.7,Tuesday,70,accident_observed,High Risk
+367,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.0278,77.538091,19,Foggy,Damaged,Low,Night,Highway,0.8,Thursday,45,accident_observed,High Risk
+368,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.894895,77.489922,6,Rainy,Wet,Low,Afternoon,Rural Road,4.1,Monday,70,accident_observed,High Risk
+369,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.998555,77.656276,0,Clear,Wet,Medium,Evening,Urban Road,8.5,Tuesday,55,accident_observed,Medium Risk
+370,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.100791,77.602354,22,Clear,Dry,Medium,Night,Rural Road,8.0,Sunday,95,accident_observed,High Risk
+371,Z01_SILK_BOARD,Silk Board Junction,12.922743,77.629782,18,Cloudy,Dry,High,Evening,Highway,6.9,Monday,80,accident_observed,High Risk
+372,Z02_HEBBAL,Hebbal Flyover Interchange,13.056563,77.565713,0,Cloudy,Wet,Low,Morning,Rural Road,9.9,Friday,60,non_accident_exposure,Medium Risk
+373,Z03_KR_PURAM,KR Puram Cable Bridge,13.01299,77.691488,11,Rainy,Wet,High,Afternoon,Highway,6.3,Sunday,80,accident_observed,High Risk
+374,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.959082,77.687294,8,Clear,Dry,High,Night,Urban Road,11.0,Monday,75,non_accident_exposure,Medium Risk
+375,Z05_ECITY,Electronic City Elevated Hwy,12.870211,77.689854,0,Clear,Dry,High,Evening,Rural Road,8.5,Wednesday,60,accident_observed,Medium Risk
+376,Z06_MEKHRI,Mekhri Circle Underpass,13.01336,77.58611,16,Clear,Dry,Low,Morning,Urban Road,8.4,Friday,50,non_accident_exposure,Low Risk
+377,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.027443,77.536396,19,Clear,Dry,Medium,Night,Highway,11.4,Sunday,45,non_accident_exposure,Medium Risk
+378,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.884719,77.513939,0,Clear,Dry,Low,Night,Urban Road,9.3,Thursday,60,non_accident_exposure,Low Risk
+379,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.985342,77.641616,22,Rainy,Wet,High,Afternoon,Urban Road,5.2,Wednesday,65,accident_observed,High Risk
+380,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.101973,77.600459,22,Clear,Damaged,High,Night,Rural Road,10.7,Friday,85,accident_observed,High Risk
+381,Z01_SILK_BOARD,Silk Board Junction,12.949039,77.649902,0,Clear,Dry,Medium,Evening,Rural Road,11.5,Wednesday,50,accident_observed,Low Risk
+382,Z02_HEBBAL,Hebbal Flyover Interchange,13.032449,77.596519,32,Clear,Dry,Low,Evening,Highway,6.7,Thursday,70,non_accident_exposure,Medium Risk
+383,Z03_KR_PURAM,KR Puram Cable Bridge,13.005843,77.683227,21,Foggy,Wet,High,Night,Highway,1.2,Wednesday,60,accident_observed,High Risk
+384,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.97437,77.67511,1,Clear,Dry,High,Afternoon,Rural Road,11.4,Friday,65,non_accident_exposure,Low Risk
+385,Z05_ECITY,Electronic City Elevated Hwy,12.835799,77.657904,20,Foggy,Dry,High,Night,Highway,0.5,Saturday,60,non_accident_exposure,High Risk
+386,Z06_MEKHRI,Mekhri Circle Underpass,13.019732,77.581344,16,Cloudy,Dry,Medium,Evening,Urban Road,6.1,Tuesday,60,accident_observed,Medium Risk
+387,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.000607,77.559156,0,Cloudy,Dry,Low,Afternoon,Rural Road,10.9,Wednesday,45,non_accident_exposure,Low Risk
+388,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.919799,77.483724,8,Cloudy,Dry,High,Night,Rural Road,11.2,Tuesday,90,accident_observed,High Risk
+389,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.977823,77.632606,21,Foggy,Dry,High,Morning,Urban Road,2.2,Tuesday,45,non_accident_exposure,High Risk
+390,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.118961,77.564437,0,Foggy,Wet,High,Night,Urban Road,1.2,Thursday,55,non_accident_exposure,High Risk
+391,Z01_SILK_BOARD,Silk Board Junction,12.913003,77.633312,16,Rainy,Wet,Medium,Evening,Highway,3.9,Friday,40,accident_observed,High Risk
+392,Z02_HEBBAL,Hebbal Flyover Interchange,13.033184,77.591738,32,Clear,Dry,High,Morning,Highway,6.5,Saturday,70,non_accident_exposure,High Risk
+393,Z03_KR_PURAM,KR Puram Cable Bridge,13.032482,77.666153,0,Clear,Dry,Low,Night,Rural Road,9.8,Sunday,50,non_accident_exposure,Low Risk
+394,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.954862,77.701093,25,Clear,Dry,Medium,Afternoon,Urban Road,6.3,Monday,75,non_accident_exposure,Medium Risk
+395,Z05_ECITY,Electronic City Elevated Hwy,12.845882,77.652523,21,Rainy,Dry,Low,Night,Highway,1.3,Wednesday,60,non_accident_exposure,High Risk
+396,Z06_MEKHRI,Mekhri Circle Underpass,12.991575,77.599618,0,Foggy,Wet,Medium,Night,Urban Road,1.3,Friday,60,accident_observed,High Risk
+397,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.021954,77.536171,18,Clear,Dry,High,Morning,Highway,10.8,Wednesday,45,accident_observed,Medium Risk
+398,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.909496,77.48871,15,Clear,Wet,High,Afternoon,Rural Road,7.2,Saturday,90,accident_observed,High Risk
+399,Z09_INDIRANAGAR,Indiranagar 100ft Road,13.001584,77.658961,0,Clear,Dry,High,Night,Rural Road,6.8,Wednesday,65,accident_observed,Medium Risk
+400,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.094423,77.594484,22,Clear,Dry,High,Afternoon,Rural Road,9.5,Monday,65,non_accident_exposure,Medium Risk
+401,Z01_SILK_BOARD,Silk Board Junction,12.923249,77.614441,10,Rainy,Wet,Low,Morning,Highway,2.1,Wednesday,50,non_accident_exposure,High Risk
+402,Z02_HEBBAL,Hebbal Flyover Interchange,13.065284,77.622474,1,Rainy,Wet,Low,Night,Urban Road,3.5,Monday,70,accident_observed,High Risk
+403,Z03_KR_PURAM,KR Puram Cable Bridge,12.997476,77.685295,21,Rainy,Wet,High,Night,Highway,5.5,Tuesday,80,accident_observed,High Risk
+404,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.974367,77.702315,7,Clear,Dry,High,Evening,Urban Road,7.2,Monday,35,accident_observed,Medium Risk
+405,Z05_ECITY,Electronic City Elevated Hwy,12.86316,77.68742,0,Clear,Dry,Low,Afternoon,Rural Road,7.1,Monday,60,non_accident_exposure,Low Risk
+406,Z06_MEKHRI,Mekhri Circle Underpass,13.009094,77.58725,16,Clear,Dry,Medium,Afternoon,Urban Road,8.2,Friday,70,non_accident_exposure,Low Risk
+407,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.02996,77.539501,19,Clear,Damaged,Low,Night,Highway,10.8,Saturday,65,accident_observed,High Risk
+408,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.880128,77.453275,0,Clear,Dry,High,Evening,Urban Road,7.5,Sunday,90,non_accident_exposure,Medium Risk
+409,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.98124,77.638323,22,Clear,Dry,Low,Afternoon,Urban Road,10.0,Friday,55,non_accident_exposure,Low Risk
+410,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.092784,77.590155,17,Clear,Dry,High,Night,Rural Road,10.2,Thursday,75,accident_observed,High Risk
+411,Z01_SILK_BOARD,Silk Board Junction,12.899178,77.601115,0,Clear,Dry,Medium,Afternoon,Rural Road,8.6,Wednesday,80,accident_observed,Medium Risk
+412,Z02_HEBBAL,Hebbal Flyover Interchange,13.040461,77.59305,32,Clear,Dry,Medium,Night,Highway,8.0,Thursday,90,accident_observed,High Risk
+413,Z03_KR_PURAM,KR Puram Cable Bridge,12.996808,77.684568,21,Clear,Dry,Low,Evening,Highway,7.6,Monday,70,non_accident_exposure,Medium Risk
+414,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.989852,77.684084,16,Clear,Dry,High,Evening,Rural Road,8.0,Wednesday,55,accident_observed,Medium Risk
+415,Z05_ECITY,Electronic City Elevated Hwy,12.842822,77.658378,21,Cloudy,Dry,Medium,Morning,Highway,9.3,Sunday,80,non_accident_exposure,High Risk
+416,Z06_MEKHRI,Mekhri Circle Underpass,13.016673,77.59313,14,Foggy,Dry,Low,Night,Urban Road,2.4,Tuesday,40,accident_observed,High Risk
+417,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.005435,77.568183,2,Rainy,Damaged,Low,Night,Rural Road,2.7,Tuesday,75,accident_observed,High Risk
+418,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.910274,77.480252,15,Cloudy,Dry,Medium,Evening,Rural Road,10.9,Tuesday,80,non_accident_exposure,Medium Risk
+419,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.978554,77.631471,19,Foggy,Dry,High,Morning,Urban Road,2.2,Tuesday,35,accident_observed,High Risk
+420,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.132363,77.565172,0,Clear,Dry,Medium,Night,Rural Road,8.8,Monday,65,accident_observed,Medium Risk
+421,Z01_SILK_BOARD,Silk Board Junction,12.916373,77.623342,18,Foggy,Wet,Low,Night,Highway,1.0,Wednesday,50,accident_observed,High Risk
+422,Z02_HEBBAL,Hebbal Flyover Interchange,13.043828,77.603221,27,Clear,Damaged,Low,Morning,Highway,8.5,Tuesday,100,accident_observed,High Risk
+423,Z03_KR_PURAM,KR Puram Cable Bridge,12.979587,77.667291,1,Clear,Dry,Medium,Afternoon,Rural Road,10.3,Friday,60,non_accident_exposure,Low Risk
+424,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.95897,77.704149,25,Clear,Dry,High,Evening,Urban Road,10.8,Friday,65,accident_observed,High Risk
+425,Z05_ECITY,Electronic City Elevated Hwy,12.837217,77.65606,20,Clear,Damaged,High,Evening,Highway,8.7,Thursday,100,accident_observed,High Risk
+426,Z06_MEKHRI,Mekhri Circle Underpass,12.981401,77.606283,0,Cloudy,Dry,Medium,Morning,Urban Road,9.4,Sunday,40,non_accident_exposure,Low Risk
+427,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.025332,77.537607,19,Cloudy,Dry,Low,Night,Highway,10.3,Thursday,85,accident_observed,High Risk
+428,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.911741,77.47324,12,Rainy,Wet,Low,Night,Rural Road,2.1,Monday,50,accident_observed,High Risk
+429,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.99988,77.670348,7,Rainy,Dry,Low,Evening,Rural Road,1.6,Thursday,55,accident_observed,High Risk
+430,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.103583,77.599176,22,Cloudy,Damaged,Low,Morning,Rural Road,7.0,Tuesday,75,accident_observed,High Risk
+431,Z01_SILK_BOARD,Silk Board Junction,12.917521,77.620464,18,Foggy,Dry,Medium,Evening,Highway,1.2,Tuesday,50,accident_observed,High Risk
+432,Z02_HEBBAL,Hebbal Flyover Interchange,13.062645,77.575359,0,Clear,Dry,Medium,Afternoon,Urban Road,6.0,Wednesday,70,non_accident_exposure,Low Risk
+433,Z03_KR_PURAM,KR Puram Cable Bridge,13.002503,77.684632,21,Clear,Damaged,Low,Afternoon,Highway,10.1,Monday,60,non_accident_exposure,Medium Risk
+434,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.957472,77.703046,25,Foggy,Wet,Medium,Night,Urban Road,3.3,Monday,45,accident_observed,High Risk
+435,Z05_ECITY,Electronic City Elevated Hwy,12.865697,77.638364,0,Clear,Dry,Low,Evening,Rural Road,8.8,Monday,60,non_accident_exposure,Low Risk
+436,Z06_MEKHRI,Mekhri Circle Underpass,13.007969,77.566721,1,Foggy,Damaged,High,Afternoon,Urban Road,3.3,Wednesday,30,accident_observed,High Risk
+437,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.036933,77.539911,19,Foggy,Damaged,Medium,Afternoon,Highway,2.6,Saturday,65,accident_observed,High Risk
+438,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.882755,77.5043,0,Foggy,Dry,Low,Afternoon,Urban Road,2.2,Friday,50,accident_observed,Medium Risk
+439,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.977698,77.631572,19,Foggy,Dry,Medium,Afternoon,Urban Road,1.6,Tuesday,55,non_accident_exposure,High Risk
+440,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.102167,77.58546,13,Foggy,Wet,High,Morning,Rural Road,1.3,Friday,85,accident_observed,High Risk
+441,Z01_SILK_BOARD,Silk Board Junction,12.945459,77.594402,1,Clear,Dry,High,Afternoon,Urban Road,9.2,Friday,70,non_accident_exposure,Low Risk
+442,Z02_HEBBAL,Hebbal Flyover Interchange,13.035329,77.602878,32,Cloudy,Dry,Low,Afternoon,Highway,12.0,Monday,70,non_accident_exposure,Medium Risk
+443,Z03_KR_PURAM,KR Puram Cable Bridge,13.007426,77.673378,12,Clear,Dry,Medium,Afternoon,Highway,10.3,Saturday,60,accident_observed,Medium Risk
+444,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.983899,77.681478,0,Cloudy,Dry,Medium,Night,Urban Road,11.8,Thursday,65,non_accident_exposure,Medium Risk
+445,Z05_ECITY,Electronic City Elevated Hwy,12.840668,77.65648,21,Clear,Damaged,Medium,Night,Highway,8.9,Sunday,60,accident_observed,High Risk
+446,Z06_MEKHRI,Mekhri Circle Underpass,12.99931,77.58858,8,Clear,Dry,Medium,Night,Urban Road,8.7,Monday,50,accident_observed,Medium Risk
+447,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.046827,77.525829,1,Cloudy,Wet,Medium,Night,Rural Road,8.2,Saturday,65,non_accident_exposure,High Risk
+448,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.911241,77.493112,11,Cloudy,Dry,Low,Afternoon,Rural Road,11.6,Sunday,80,non_accident_exposure,Medium Risk
+449,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.979623,77.631703,20,Clear,Dry,Medium,Morning,Urban Road,9.8,Saturday,55,accident_observed,Medium Risk
+450,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.070035,77.622026,1,Foggy,Wet,Medium,Night,Urban Road,2.4,Wednesday,65,accident_observed,High Risk
+451,Z01_SILK_BOARD,Silk Board Junction,12.927776,77.62065,11,Clear,Wet,Medium,Night,Highway,9.9,Saturday,80,non_accident_exposure,High Risk
+452,Z02_HEBBAL,Hebbal Flyover Interchange,13.035436,77.599357,32,Rainy,Wet,High,Night,Highway,3.8,Friday,80,accident_observed,High Risk
+453,Z03_KR_PURAM,KR Puram Cable Bridge,12.984342,77.713342,0,Clear,Dry,High,Evening,Urban Road,10.5,Tuesday,80,non_accident_exposure,Medium Risk
+454,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.959121,77.69318,24,Foggy,Dry,High,Afternoon,Urban Road,1.6,Tuesday,65,accident_observed,High Risk
+455,Z05_ECITY,Electronic City Elevated Hwy,12.850907,77.658285,21,Cloudy,Dry,Low,Afternoon,Highway,6.4,Wednesday,90,accident_observed,Medium Risk
+456,Z06_MEKHRI,Mekhri Circle Underpass,12.995343,77.562079,0,Clear,Dry,Medium,Night,Urban Road,9.5,Monday,30,accident_observed,Medium Risk
+457,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.036318,77.53864,19,Cloudy,Dry,Low,Night,Highway,7.3,Friday,85,non_accident_exposure,High Risk
+458,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.907334,77.477884,15,Rainy,Wet,Medium,Afternoon,Rural Road,5.9,Wednesday,80,accident_observed,High Risk
+459,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.94682,77.669507,0,Clear,Damaged,Low,Morning,Urban Road,8.4,Sunday,65,non_accident_exposure,Medium Risk
+460,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.10908,77.591129,17,Foggy,Wet,Low,Morning,Rural Road,1.7,Saturday,75,accident_observed,High Risk
+461,Z01_SILK_BOARD,Silk Board Junction,12.916625,77.625096,18,Cloudy,Dry,High,Night,Highway,8.7,Thursday,80,non_accident_exposure,High Risk
+462,Z02_HEBBAL,Hebbal Flyover Interchange,13.067577,77.569517,0,Clear,Dry,High,Morning,Urban Road,6.9,Thursday,60,accident_observed,Medium Risk
+463,Z03_KR_PURAM,KR Puram Cable Bridge,12.997975,77.678357,21,Cloudy,Dry,Low,Night,Highway,8.7,Saturday,90,accident_observed,High Risk
+464,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.962887,77.699821,25,Rainy,Wet,Medium,Night,Urban Road,1.9,Sunday,55,accident_observed,High Risk
+465,Z05_ECITY,Electronic City Elevated Hwy,12.871521,77.633887,0,Cloudy,Dry,High,Evening,Urban Road,9.0,Friday,100,non_accident_exposure,Medium Risk
+466,Z06_MEKHRI,Mekhri Circle Underpass,13.013693,77.58311,16,Foggy,Damaged,Medium,Afternoon,Urban Road,3.4,Tuesday,50,accident_observed,High Risk
+467,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.030525,77.542144,19,Foggy,Damaged,Low,Evening,Highway,2.7,Tuesday,65,accident_observed,High Risk
+468,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.883069,77.453399,0,Cloudy,Dry,High,Afternoon,Urban Road,8.2,Monday,80,accident_observed,Medium Risk
+469,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.981274,77.636965,22,Cloudy,Dry,High,Night,Urban Road,7.3,Tuesday,65,non_accident_exposure,High Risk
+470,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.109619,77.596982,21,Clear,Dry,Medium,Night,Rural Road,10.1,Saturday,65,non_accident_exposure,Medium Risk
+471,Z01_SILK_BOARD,Silk Board Junction,12.9337,77.641396,0,Foggy,Damaged,Low,Morning,Urban Road,3.3,Sunday,70,non_accident_exposure,High Risk
+472,Z02_HEBBAL,Hebbal Flyover Interchange,13.03121,77.59976,32,Clear,Dry,Medium,Evening,Highway,8.5,Sunday,90,accident_observed,High Risk
+473,Z03_KR_PURAM,KR Puram Cable Bridge,12.996782,77.683719,21,Foggy,Dry,Medium,Morning,Highway,3.1,Tuesday,70,non_accident_exposure,High Risk
+474,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.981878,77.676288,0,Rainy,Wet,Low,Afternoon,Urban Road,5.9,Saturday,35,accident_observed,Medium Risk
+475,Z05_ECITY,Electronic City Elevated Hwy,12.846778,77.658196,21,Cloudy,Damaged,Medium,Afternoon,Highway,8.3,Monday,60,non_accident_exposure,High Risk
+476,Z06_MEKHRI,Mekhri Circle Underpass,13.016611,77.588401,16,Clear,Dry,High,Night,Urban Road,6.9,Tuesday,30,accident_observed,High Risk
+477,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.051807,77.514802,0,Clear,Dry,High,Morning,Rural Road,10.8,Sunday,75,accident_observed,Medium Risk
+478,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.916004,77.484465,15,Rainy,Wet,Low,Night,Rural Road,3.8,Wednesday,50,non_accident_exposure,High Risk
+479,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.981055,77.646545,22,Foggy,Wet,Low,Evening,Urban Road,2.2,Monday,65,accident_observed,High Risk
+480,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.116787,77.56849,0,Clear,Dry,High,Afternoon,Urban Road,6.7,Friday,85,non_accident_exposure,Medium Risk
+481,Z01_SILK_BOARD,Silk Board Junction,12.919767,77.625817,18,Clear,Dry,Low,Morning,Highway,9.4,Monday,80,accident_observed,Medium Risk
+482,Z02_HEBBAL,Hebbal Flyover Interchange,13.049458,77.604975,8,Clear,Dry,Medium,Night,Highway,11.7,Tuesday,100,non_accident_exposure,Medium Risk
+483,Z03_KR_PURAM,KR Puram Cable Bridge,13.025085,77.709805,0,Rainy,Wet,Low,Afternoon,Urban Road,4.6,Tuesday,60,non_accident_exposure,Medium Risk
+484,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.968996,77.698026,22,Clear,Dry,Low,Evening,Urban Road,9.7,Wednesday,65,non_accident_exposure,Medium Risk
+485,Z05_ECITY,Electronic City Elevated Hwy,12.848345,77.665391,21,Cloudy,Dry,Low,Afternoon,Highway,11.6,Monday,80,accident_observed,Medium Risk
+486,Z06_MEKHRI,Mekhri Circle Underpass,13.036282,77.561365,1,Clear,Damaged,Low,Afternoon,Urban Road,8.6,Wednesday,30,non_accident_exposure,Low Risk
+487,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.026235,77.535756,19,Clear,Dry,Medium,Afternoon,Highway,11.5,Sunday,55,non_accident_exposure,Medium Risk
+488,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.91057,77.485152,15,Cloudy,Dry,Medium,Night,Rural Road,9.2,Monday,90,accident_observed,High Risk
+489,Z09_INDIRANAGAR,Indiranagar 100ft Road,13.002776,77.610558,0,Clear,Damaged,Medium,Night,Rural Road,8.3,Friday,35,non_accident_exposure,Medium Risk
+490,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.109065,77.594626,21,Rainy,Wet,High,Evening,Rural Road,6.1,Saturday,65,accident_observed,High Risk
+491,Z01_SILK_BOARD,Silk Board Junction,12.9124,77.62679,18,Rainy,Wet,Medium,Evening,Highway,3.6,Thursday,80,non_accident_exposure,High Risk
+492,Z02_HEBBAL,Hebbal Flyover Interchange,13.061606,77.565893,0,Rainy,Wet,Low,Morning,Urban Road,1.5,Monday,70,accident_observed,High Risk
+493,Z03_KR_PURAM,KR Puram Cable Bridge,13.005091,77.686787,21,Cloudy,Wet,Medium,Afternoon,Highway,6.1,Thursday,80,non_accident_exposure,High Risk
+494,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.957277,77.699296,25,Foggy,Damaged,High,Night,Urban Road,2.7,Saturday,75,accident_observed,High Risk
+495,Z05_ECITY,Electronic City Elevated Hwy,12.813298,77.634875,0,Cloudy,Dry,High,Afternoon,Urban Road,11.3,Monday,80,non_accident_exposure,Medium Risk
+496,Z06_MEKHRI,Mekhri Circle Underpass,13.006111,77.578751,16,Clear,Dry,Low,Morning,Urban Road,11.5,Wednesday,50,non_accident_exposure,Low Risk
+497,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.028466,77.541266,19,Foggy,Wet,High,Morning,Highway,3.3,Thursday,85,accident_observed,High Risk
+498,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.928685,77.499622,0,Clear,Wet,Low,Morning,Rural Road,8.4,Thursday,60,accident_observed,Low Risk
+499,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.975235,77.640515,22,Clear,Dry,High,Evening,Urban Road,6.9,Tuesday,55,non_accident_exposure,Medium Risk
+500,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.103535,77.600453,22,Clear,Dry,Low,Afternoon,Rural Road,11.0,Wednesday,85,accident_observed,Medium Risk
+501,Z01_SILK_BOARD,Silk Board Junction,12.900819,77.639484,0,Rainy,Wet,Low,Afternoon,Rural Road,6.0,Saturday,60,non_accident_exposure,Medium Risk
+502,Z02_HEBBAL,Hebbal Flyover Interchange,13.040128,77.595806,32,Foggy,Damaged,High,Night,Highway,1.6,Tuesday,60,non_accident_exposure,High Risk
+503,Z03_KR_PURAM,KR Puram Cable Bridge,13.001957,77.681746,21,Clear,Dry,Low,Evening,Highway,10.1,Thursday,90,accident_observed,Medium Risk
+504,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.975504,77.720312,0,Clear,Dry,Low,Evening,Urban Road,7.5,Saturday,65,non_accident_exposure,Low Risk
+505,Z05_ECITY,Electronic City Elevated Hwy,12.842492,77.65055,20,Foggy,Wet,High,Afternoon,Highway,1.0,Tuesday,60,non_accident_exposure,High Risk
+506,Z06_MEKHRI,Mekhri Circle Underpass,13.012837,77.588732,16,Foggy,Dry,Medium,Evening,Urban Road,0.6,Saturday,40,accident_observed,High Risk
+507,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.051646,77.566846,0,Clear,Dry,Medium,Night,Urban Road,7.7,Wednesday,45,non_accident_exposure,Medium Risk
+508,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.908264,77.480839,15,Clear,Dry,Medium,Night,Rural Road,8.6,Wednesday,70,accident_observed,Medium Risk
+509,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.979148,77.641322,22,Rainy,Damaged,High,Evening,Urban Road,2.8,Saturday,65,accident_observed,High Risk
+510,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.075766,77.566218,0,Clear,Wet,High,Afternoon,Urban Road,6.7,Saturday,85,non_accident_exposure,Medium Risk
+511,Z01_SILK_BOARD,Silk Board Junction,12.923866,77.626936,18,Clear,Wet,Low,Afternoon,Highway,11.9,Monday,50,accident_observed,Medium Risk
+512,Z02_HEBBAL,Hebbal Flyover Interchange,13.042294,77.60472,26,Cloudy,Damaged,Medium,Morning,Highway,11.4,Thursday,60,accident_observed,High Risk
+513,Z03_KR_PURAM,KR Puram Cable Bridge,12.983362,77.711344,0,Clear,Dry,High,Afternoon,Rural Road,9.4,Thursday,90,accident_observed,Medium Risk
+514,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.948419,77.701125,18,Cloudy,Dry,Low,Morning,Urban Road,7.6,Tuesday,75,accident_observed,Medium Risk
+515,Z05_ECITY,Electronic City Elevated Hwy,12.841485,77.649521,16,Cloudy,Dry,High,Evening,Highway,10.2,Wednesday,70,accident_observed,High Risk
+516,Z06_MEKHRI,Mekhri Circle Underpass,12.995925,77.563539,0,Foggy,Damaged,Low,Evening,Urban Road,1.3,Saturday,40,non_accident_exposure,High Risk
+517,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.02918,77.543548,19,Foggy,Wet,Medium,Morning,Highway,3.4,Saturday,85,non_accident_exposure,High Risk
+518,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.911034,77.478354,15,Foggy,Dry,High,Evening,Rural Road,1.5,Tuesday,70,non_accident_exposure,High Risk
+519,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.951116,77.671876,0,Clear,Dry,Low,Night,Urban Road,9.6,Wednesday,45,non_accident_exposure,Low Risk
+520,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.108131,77.591566,20,Foggy,Wet,Medium,Morning,Rural Road,0.9,Thursday,65,accident_observed,High Risk
+521,Z01_SILK_BOARD,Silk Board Junction,12.919071,77.620663,18,Rainy,Damaged,Medium,Morning,Highway,2.0,Wednesday,50,accident_observed,High Risk
+522,Z02_HEBBAL,Hebbal Flyover Interchange,13.019619,77.574751,11,Rainy,Wet,High,Afternoon,Urban Road,3.2,Friday,60,accident_observed,High Risk
+523,Z03_KR_PURAM,KR Puram Cable Bridge,13.011408,77.685836,21,Cloudy,Dry,Low,Morning,Highway,6.3,Wednesday,60,non_accident_exposure,Medium Risk
+524,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.9563,77.710825,23,Rainy,Damaged,Low,Afternoon,Urban Road,5.7,Tuesday,65,accident_observed,High Risk
+525,Z05_ECITY,Electronic City Elevated Hwy,12.874063,77.68084,0,Clear,Dry,High,Morning,Urban Road,10.2,Sunday,60,non_accident_exposure,Medium Risk
+526,Z06_MEKHRI,Mekhri Circle Underpass,13.014478,77.585073,16,Cloudy,Dry,Low,Evening,Urban Road,8.6,Saturday,50,non_accident_exposure,Low Risk
+527,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.032428,77.537164,19,Cloudy,Damaged,Low,Morning,Highway,6.7,Tuesday,45,accident_observed,High Risk
+528,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.925112,77.452575,0,Foggy,Dry,High,Afternoon,Rural Road,2.0,Tuesday,70,accident_observed,High Risk
+529,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.975813,77.651723,18,Clear,Dry,Medium,Morning,Urban Road,8.2,Sunday,30,non_accident_exposure,Medium Risk
+530,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.089093,77.598182,17,Rainy,Damaged,Low,Morning,Rural Road,6.4,Friday,85,non_accident_exposure,High Risk
+531,Z01_SILK_BOARD,Silk Board Junction,12.935159,77.655711,0,Clear,Dry,Medium,Night,Rural Road,7.9,Friday,60,non_accident_exposure,Medium Risk
+532,Z02_HEBBAL,Hebbal Flyover Interchange,13.045881,77.591844,26,Rainy,Wet,Low,Night,Highway,3.9,Monday,100,accident_observed,High Risk
+533,Z03_KR_PURAM,KR Puram Cable Bridge,12.991814,77.682895,19,Cloudy,Dry,Medium,Morning,Highway,6.5,Tuesday,50,accident_observed,Medium Risk
+534,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.943087,77.722235,0,Cloudy,Wet,Medium,Afternoon,Rural Road,6.8,Tuesday,45,non_accident_exposure,Medium Risk
+535,Z05_ECITY,Electronic City Elevated Hwy,12.848012,77.66123,21,Cloudy,Dry,Low,Night,Highway,8.3,Wednesday,60,accident_observed,Medium Risk
+536,Z06_MEKHRI,Mekhri Circle Underpass,13.003966,77.589306,15,Clear,Dry,Low,Morning,Urban Road,6.5,Friday,60,non_accident_exposure,Low Risk
+537,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.005514,77.513182,0,Foggy,Dry,Medium,Night,Urban Road,1.7,Wednesday,45,accident_observed,High Risk
+538,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.917524,77.482846,13,Clear,Damaged,Medium,Evening,Rural Road,10.1,Friday,90,accident_observed,High Risk
+539,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.980209,77.653405,16,Clear,Dry,Low,Afternoon,Urban Road,8.3,Thursday,65,non_accident_exposure,Low Risk
+540,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.071818,77.619416,1,Foggy,Wet,Low,Evening,Rural Road,1.6,Tuesday,75,accident_observed,High Risk
+541,Z01_SILK_BOARD,Silk Board Junction,12.924302,77.627312,18,Cloudy,Dry,High,Morning,Highway,7.7,Monday,50,accident_observed,Medium Risk
+542,Z02_HEBBAL,Hebbal Flyover Interchange,13.030503,77.589565,30,Clear,Dry,High,Morning,Highway,11.9,Friday,90,accident_observed,High Risk
+543,Z03_KR_PURAM,KR Puram Cable Bridge,13.017785,77.699644,0,Clear,Dry,Low,Evening,Rural Road,8.4,Saturday,70,accident_observed,Low Risk
+544,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.957699,77.693546,24,Clear,Wet,High,Night,Urban Road,6.9,Thursday,75,non_accident_exposure,High Risk
+545,Z05_ECITY,Electronic City Elevated Hwy,12.848372,77.66096,21,Foggy,Dry,High,Afternoon,Highway,2.3,Tuesday,70,non_accident_exposure,High Risk
+546,Z06_MEKHRI,Mekhri Circle Underpass,13.034307,77.562737,1,Clear,Damaged,High,Night,Urban Road,8.6,Tuesday,70,accident_observed,High Risk
+547,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.035369,77.539045,19,Cloudy,Dry,Medium,Morning,Highway,6.1,Thursday,45,accident_observed,Medium Risk
+548,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.90904,77.489359,15,Clear,Dry,Medium,Evening,Rural Road,10.3,Thursday,70,non_accident_exposure,Medium Risk
+549,Z09_INDIRANAGAR,Indiranagar 100ft Road,13.004455,77.609823,0,Cloudy,Dry,Medium,Night,Rural Road,8.2,Sunday,65,accident_observed,Medium Risk
+550,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.099262,77.603908,22,Clear,Dry,Medium,Morning,Rural Road,9.0,Friday,55,non_accident_exposure,Low Risk
+551,Z01_SILK_BOARD,Silk Board Junction,12.918032,77.634001,15,Clear,Damaged,Low,Night,Highway,7.7,Sunday,40,accident_observed,High Risk
+552,Z02_HEBBAL,Hebbal Flyover Interchange,13.05872,77.613855,1,Clear,Dry,Medium,Night,Urban Road,11.8,Thursday,80,accident_observed,Medium Risk
+553,Z03_KR_PURAM,KR Puram Cable Bridge,12.997091,77.690762,21,Clear,Wet,Medium,Morning,Highway,6.7,Friday,60,accident_observed,High Risk
+554,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.95812,77.686248,7,Cloudy,Dry,Medium,Night,Urban Road,10.9,Tuesday,35,accident_observed,Medium Risk
+555,Z05_ECITY,Electronic City Elevated Hwy,12.814005,77.679787,0,Foggy,Dry,Medium,Morning,Rural Road,0.6,Sunday,90,accident_observed,High Risk
+556,Z06_MEKHRI,Mekhri Circle Underpass,13.006847,77.582885,16,Clear,Damaged,Medium,Afternoon,Urban Road,8.1,Tuesday,50,non_accident_exposure,Medium Risk
+557,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.021734,77.541685,19,Cloudy,Damaged,High,Night,Highway,8.6,Sunday,45,accident_observed,High Risk
+558,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.887597,77.498041,0,Cloudy,Damaged,Medium,Morning,Rural Road,9.0,Wednesday,90,non_accident_exposure,Medium Risk
+559,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.991542,77.639827,8,Cloudy,Dry,High,Morning,Urban Road,9.8,Monday,35,non_accident_exposure,Medium Risk
+560,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.097155,77.597438,22,Clear,Dry,High,Morning,Rural Road,7.1,Wednesday,75,accident_observed,Medium Risk
+561,Z01_SILK_BOARD,Silk Board Junction,12.941235,77.596912,1,Foggy,Wet,Medium,Night,Rural Road,1.7,Monday,50,accident_observed,High Risk
+562,Z02_HEBBAL,Hebbal Flyover Interchange,13.03716,77.60007,32,Clear,Dry,High,Evening,Highway,10.1,Saturday,100,non_accident_exposure,High Risk
+563,Z03_KR_PURAM,KR Puram Cable Bridge,13.003287,77.683098,21,Clear,Damaged,Low,Night,Highway,6.5,Monday,80,accident_observed,High Risk
+564,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.982657,77.674749,0,Cloudy,Dry,High,Night,Urban Road,10.7,Tuesday,65,non_accident_exposure,Medium Risk
+565,Z05_ECITY,Electronic City Elevated Hwy,12.839425,77.668084,18,Rainy,Damaged,High,Night,Highway,4.5,Monday,80,accident_observed,High Risk
+566,Z06_MEKHRI,Mekhri Circle Underpass,13.005287,77.580941,16,Cloudy,Damaged,Low,Night,Urban Road,10.0,Monday,30,accident_observed,Medium Risk
+567,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.057793,77.561597,0,Cloudy,Damaged,Medium,Afternoon,Rural Road,7.5,Sunday,45,accident_observed,Medium Risk
+568,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.901249,77.47288,9,Clear,Damaged,Medium,Afternoon,Rural Road,9.1,Monday,60,non_accident_exposure,Medium Risk
+569,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.97187,77.633718,19,Cloudy,Dry,High,Afternoon,Urban Road,7.6,Wednesday,35,accident_observed,Medium Risk
+570,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.085227,77.57158,0,Clear,Wet,High,Evening,Urban Road,11.9,Tuesday,65,accident_observed,Medium Risk
+571,Z01_SILK_BOARD,Silk Board Junction,12.913676,77.622889,18,Cloudy,Wet,High,Morning,Highway,10.6,Wednesday,40,accident_observed,High Risk
+572,Z02_HEBBAL,Hebbal Flyover Interchange,13.032729,77.594743,32,Rainy,Wet,Medium,Evening,Highway,1.6,Tuesday,60,accident_observed,High Risk
+573,Z03_KR_PURAM,KR Puram Cable Bridge,13.031716,77.662856,1,Rainy,Dry,High,Morning,Urban Road,1.4,Saturday,80,non_accident_exposure,High Risk
+574,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.962468,77.702345,25,Clear,Dry,High,Morning,Urban Road,9.4,Monday,55,non_accident_exposure,Medium Risk
+575,Z05_ECITY,Electronic City Elevated Hwy,12.83765,77.660966,21,Rainy,Wet,Low,Afternoon,Highway,5.1,Friday,60,accident_observed,High Risk
+576,Z06_MEKHRI,Mekhri Circle Underpass,12.981963,77.553224,0,Clear,Dry,High,Afternoon,Rural Road,6.5,Wednesday,60,accident_observed,Medium Risk
+577,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.03573,77.545615,19,Foggy,Wet,Medium,Night,Highway,2.9,Tuesday,65,non_accident_exposure,High Risk
+578,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.91552,77.481734,15,Rainy,Wet,Low,Night,Rural Road,2.7,Thursday,80,accident_observed,High Risk
+579,Z09_INDIRANAGAR,Indiranagar 100ft Road,13.00727,77.615476,0,Rainy,Wet,High,Morning,Rural Road,3.1,Tuesday,30,accident_observed,High Risk
+580,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.099607,77.58735,20,Cloudy,Dry,Low,Afternoon,Rural Road,8.4,Sunday,75,non_accident_exposure,Low Risk
+581,Z01_SILK_BOARD,Silk Board Junction,12.919317,77.627597,18,Clear,Dry,Medium,Morning,Highway,6.9,Monday,60,accident_observed,Medium Risk
+582,Z02_HEBBAL,Hebbal Flyover Interchange,13.066079,77.575445,0,Foggy,Wet,Medium,Morning,Rural Road,0.7,Saturday,90,accident_observed,High Risk
+583,Z03_KR_PURAM,KR Puram Cable Bridge,12.999646,77.687797,21,Cloudy,Dry,Medium,Morning,Highway,11.9,Monday,80,accident_observed,High Risk
+584,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.963405,77.697104,25,Foggy,Damaged,Medium,Evening,Urban Road,3.5,Tuesday,65,accident_observed,High Risk
+585,Z05_ECITY,Electronic City Elevated Hwy,12.824464,77.644019,0,Clear,Wet,Medium,Evening,Rural Road,10.3,Thursday,60,non_accident_exposure,Medium Risk
+586,Z06_MEKHRI,Mekhri Circle Underpass,13.010044,77.576844,16,Rainy,Damaged,Low,Evening,Urban Road,6.3,Friday,30,accident_observed,High Risk
+587,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.029259,77.541135,19,Clear,Dry,Medium,Afternoon,Highway,10.1,Tuesday,45,accident_observed,Medium Risk
+588,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.87722,77.463385,0,Cloudy,Dry,Low,Evening,Rural Road,11.7,Saturday,90,non_accident_exposure,Medium Risk
+589,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.972206,77.646649,21,Cloudy,Dry,Medium,Afternoon,Urban Road,6.7,Sunday,65,accident_observed,Medium Risk
+590,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.091438,77.593645,19,Rainy,Wet,Medium,Evening,Rural Road,4.6,Sunday,85,accident_observed,High Risk
+591,Z01_SILK_BOARD,Silk Board Junction,12.945725,77.602799,1,Cloudy,Dry,Low,Morning,Urban Road,9.9,Thursday,40,non_accident_exposure,Low Risk
+592,Z02_HEBBAL,Hebbal Flyover Interchange,13.043769,77.592227,30,Clear,Wet,High,Evening,Highway,10.6,Sunday,80,accident_observed,High Risk
+593,Z03_KR_PURAM,KR Puram Cable Bridge,12.995217,77.675662,16,Clear,Dry,Medium,Night,Highway,11.5,Sunday,90,accident_observed,Medium Risk
+594,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.981293,77.732275,0,Rainy,Wet,Low,Morning,Urban Road,3.5,Monday,65,accident_observed,Medium Risk
+595,Z05_ECITY,Electronic City Elevated Hwy,12.853169,77.661647,21,Rainy,Wet,Low,Evening,Highway,6.1,Thursday,70,accident_observed,High Risk
+596,Z06_MEKHRI,Mekhri Circle Underpass,13.01697,77.587646,16,Clear,Dry,Medium,Afternoon,Urban Road,10.4,Wednesday,40,non_accident_exposure,Low Risk
+597,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.052503,77.564717,0,Clear,Dry,Low,Afternoon,Urban Road,7.5,Monday,45,non_accident_exposure,Low Risk
+598,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.90625,77.480987,15,Foggy,Wet,Low,Evening,Rural Road,1.6,Thursday,60,accident_observed,High Risk
+599,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.980651,77.648298,22,Foggy,Dry,Low,Night,Urban Road,0.4,Saturday,45,accident_observed,High Risk
+600,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.082867,77.626598,0,Clear,Dry,Medium,Morning,Urban Road,8.8,Wednesday,55,non_accident_exposure,Low Risk
+601,Z01_SILK_BOARD,Silk Board Junction,12.91775,77.623032,18,Clear,Dry,Low,Night,Highway,6.0,Monday,40,non_accident_exposure,Medium Risk
+602,Z02_HEBBAL,Hebbal Flyover Interchange,13.029338,77.600431,32,Clear,Dry,Medium,Evening,Highway,6.6,Thursday,90,accident_observed,High Risk
+603,Z03_KR_PURAM,KR Puram Cable Bridge,13.027478,77.705693,0,Clear,Dry,High,Night,Urban Road,10.3,Wednesday,90,non_accident_exposure,Medium Risk
+604,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.957985,77.706098,25,Clear,Dry,High,Night,Urban Road,7.5,Wednesday,45,accident_observed,High Risk
+605,Z05_ECITY,Electronic City Elevated Hwy,12.84993,77.673045,9,Foggy,Damaged,High,Night,Highway,3.1,Friday,70,non_accident_exposure,High Risk
+606,Z06_MEKHRI,Mekhri Circle Underpass,13.036716,77.603758,32,Clear,Dry,High,Morning,Rural Road,8.1,Sunday,60,accident_observed,High Risk
+607,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.029841,77.536002,19,Clear,Dry,Low,Night,Highway,11.6,Saturday,55,non_accident_exposure,Medium Risk
+608,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.907439,77.486116,15,Clear,Dry,Low,Evening,Rural Road,8.7,Sunday,90,accident_observed,Medium Risk
+609,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.998599,77.661788,0,Cloudy,Dry,Medium,Afternoon,Urban Road,6.8,Saturday,45,non_accident_exposure,Low Risk
+610,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.107681,77.600271,21,Clear,Damaged,High,Night,Rural Road,7.5,Thursday,85,non_accident_exposure,High Risk
+611,Z01_SILK_BOARD,Silk Board Junction,12.921192,77.626275,18,Clear,Dry,High,Evening,Highway,9.4,Sunday,80,accident_observed,High Risk
+612,Z02_HEBBAL,Hebbal Flyover Interchange,13.060223,77.617185,1,Clear,Damaged,Low,Night,Rural Road,8.8,Monday,70,non_accident_exposure,Medium Risk
+613,Z03_KR_PURAM,KR Puram Cable Bridge,12.998961,77.678386,21,Foggy,Wet,Medium,Night,Highway,1.5,Thursday,80,non_accident_exposure,High Risk
+614,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.960317,77.692981,24,Foggy,Wet,High,Evening,Urban Road,1.2,Tuesday,75,accident_observed,High Risk
+615,Z05_ECITY,Electronic City Elevated Hwy,12.86111,77.677341,0,Foggy,Wet,High,Night,Urban Road,2.8,Monday,60,accident_observed,High Risk
+616,Z06_MEKHRI,Mekhri Circle Underpass,13.027665,77.575025,0,Rainy,Wet,Low,Morning,Urban Road,5.8,Saturday,40,non_accident_exposure,Medium Risk
+617,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.015196,77.535433,9,Clear,Damaged,Low,Evening,Highway,9.8,Saturday,65,non_accident_exposure,Medium Risk
+618,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.89115,77.465199,0,Cloudy,Dry,Low,Night,Urban Road,7.5,Sunday,90,non_accident_exposure,Medium Risk
+619,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.981034,77.64176,22,Rainy,Damaged,High,Evening,Urban Road,5.5,Sunday,65,accident_observed,High Risk
+620,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.090806,77.589175,14,Clear,Wet,Low,Afternoon,Rural Road,9.9,Thursday,85,accident_observed,Medium Risk
+621,Z01_SILK_BOARD,Silk Board Junction,12.886395,77.645045,0,Clear,Dry,Medium,Night,Rural Road,10.8,Tuesday,40,accident_observed,Medium Risk
+622,Z02_HEBBAL,Hebbal Flyover Interchange,13.038521,77.595733,32,Foggy,Wet,Medium,Afternoon,Highway,1.8,Thursday,90,accident_observed,High Risk
+623,Z03_KR_PURAM,KR Puram Cable Bridge,13.006342,77.683908,21,Cloudy,Dry,High,Night,Highway,8.1,Friday,50,accident_observed,High Risk
+624,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.981911,77.681368,0,Cloudy,Dry,High,Night,Rural Road,8.4,Thursday,75,non_accident_exposure,Medium Risk
+625,Z05_ECITY,Electronic City Elevated Hwy,12.834013,77.654408,14,Cloudy,Dry,Medium,Evening,Highway,6.8,Friday,100,accident_observed,High Risk
+626,Z06_MEKHRI,Mekhri Circle Underpass,13.009896,77.583071,16,Foggy,Wet,Medium,Afternoon,Urban Road,2.5,Sunday,40,accident_observed,High Risk
+627,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.001121,77.568749,0,Rainy,Dry,Low,Morning,Urban Road,4.4,Thursday,65,non_accident_exposure,Medium Risk
+628,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.901559,77.479116,15,Clear,Damaged,Low,Afternoon,Rural Road,9.4,Wednesday,80,non_accident_exposure,Medium Risk
+629,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.977571,77.644392,23,Clear,Wet,Low,Morning,Urban Road,10.9,Friday,30,accident_observed,Medium Risk
+630,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.070514,77.624465,1,Rainy,Damaged,High,Night,Urban Road,2.9,Sunday,65,accident_observed,High Risk
+631,Z01_SILK_BOARD,Silk Board Junction,12.912645,77.624642,18,Foggy,Wet,Low,Night,Highway,0.8,Thursday,70,accident_observed,High Risk
+632,Z02_HEBBAL,Hebbal Flyover Interchange,13.030721,77.594478,32,Rainy,Dry,Low,Afternoon,Highway,4.0,Sunday,80,non_accident_exposure,High Risk
+633,Z03_KR_PURAM,KR Puram Cable Bridge,13.022837,77.700655,0,Cloudy,Damaged,High,Afternoon,Rural Road,6.4,Thursday,90,accident_observed,High Risk
+634,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.962064,77.689021,12,Clear,Dry,Medium,Afternoon,Urban Road,8.0,Wednesday,35,non_accident_exposure,Low Risk
+635,Z05_ECITY,Electronic City Elevated Hwy,12.83664,77.657591,20,Cloudy,Dry,Low,Night,Highway,11.3,Monday,100,accident_observed,High Risk
+636,Z06_MEKHRI,Mekhri Circle Underpass,12.990821,77.552352,0,Rainy,Wet,High,Night,Urban Road,1.4,Wednesday,30,accident_observed,High Risk
+637,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.024572,77.540984,19,Clear,Dry,Low,Morning,Highway,10.7,Monday,45,non_accident_exposure,Low Risk
+638,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.898165,77.488118,14,Foggy,Wet,Medium,Afternoon,Rural Road,0.6,Thursday,80,accident_observed,High Risk
+639,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.955955,77.66178,0,Clear,Damaged,Low,Morning,Urban Road,7.4,Thursday,65,accident_observed,Low Risk
+640,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.093705,77.594403,22,Clear,Dry,Low,Evening,Rural Road,7.1,Wednesday,95,non_accident_exposure,Medium Risk
+641,Z01_SILK_BOARD,Silk Board Junction,12.917865,77.628372,18,Foggy,Wet,Low,Morning,Highway,0.8,Wednesday,80,non_accident_exposure,High Risk
+642,Z02_HEBBAL,Hebbal Flyover Interchange,13.01326,77.628004,1,Cloudy,Dry,High,Evening,Rural Road,9.9,Saturday,100,accident_observed,High Risk
+643,Z03_KR_PURAM,KR Puram Cable Bridge,13.01234,77.688432,18,Foggy,Wet,Low,Afternoon,Highway,1.3,Sunday,90,accident_observed,High Risk
+644,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.968085,77.694058,21,Clear,Damaged,High,Night,Urban Road,10.2,Monday,35,accident_observed,High Risk
+645,Z05_ECITY,Electronic City Elevated Hwy,12.825605,77.680307,0,Cloudy,Dry,Medium,Night,Urban Road,11.1,Sunday,90,accident_observed,Medium Risk
+646,Z06_MEKHRI,Mekhri Circle Underpass,13.012799,77.585839,16,Clear,Dry,Medium,Morning,Urban Road,9.2,Friday,50,non_accident_exposure,Low Risk
+647,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.036879,77.535392,17,Rainy,Wet,High,Night,Highway,2.9,Sunday,75,accident_observed,High Risk
+648,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.883694,77.512395,0,Cloudy,Dry,High,Evening,Urban Road,9.4,Thursday,80,non_accident_exposure,Medium Risk
+649,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.981003,77.639467,22,Clear,Wet,Low,Afternoon,Urban Road,11.7,Sunday,65,accident_observed,Medium Risk
+650,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.107562,77.595639,21,Clear,Dry,Low,Morning,Rural Road,10.6,Wednesday,95,non_accident_exposure,Medium Risk
+651,Z01_SILK_BOARD,Silk Board Junction,12.947109,77.646666,0,Rainy,Wet,Medium,Afternoon,Rural Road,6.3,Monday,80,accident_observed,High Risk
+652,Z02_HEBBAL,Hebbal Flyover Interchange,13.034141,77.596217,32,Clear,Wet,Medium,Afternoon,Highway,7.7,Tuesday,70,accident_observed,High Risk
+653,Z03_KR_PURAM,KR Puram Cable Bridge,12.999906,77.683316,21,Clear,Dry,Medium,Evening,Highway,10.1,Monday,90,accident_observed,High Risk
+654,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.99068,77.674567,7,Cloudy,Dry,High,Afternoon,Rural Road,10.3,Monday,35,non_accident_exposure,Medium Risk
+655,Z05_ECITY,Electronic City Elevated Hwy,12.846873,77.661641,21,Clear,Dry,High,Night,Highway,11.0,Monday,90,accident_observed,High Risk
+656,Z06_MEKHRI,Mekhri Circle Underpass,13.00955,77.58468,16,Rainy,Wet,Medium,Morning,Urban Road,3.6,Tuesday,50,accident_observed,High Risk
+657,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,12.997998,77.524094,1,Clear,Dry,High,Evening,Urban Road,10.3,Thursday,85,accident_observed,Medium Risk
+658,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.909901,77.485023,15,Clear,Damaged,High,Night,Rural Road,7.3,Friday,50,non_accident_exposure,High Risk
+659,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.97664,77.64049,22,Rainy,Wet,Medium,Afternoon,Urban Road,3.4,Sunday,65,accident_observed,High Risk
+660,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.119625,77.624019,0,Clear,Dry,Medium,Evening,Urban Road,10.4,Wednesday,95,non_accident_exposure,Medium Risk
+661,Z01_SILK_BOARD,Silk Board Junction,12.924582,77.619709,17,Foggy,Wet,High,Afternoon,Highway,1.7,Friday,50,accident_observed,High Risk
+662,Z02_HEBBAL,Hebbal Flyover Interchange,13.030249,77.599761,32,Clear,Dry,Medium,Afternoon,Highway,6.5,Friday,90,accident_observed,High Risk
+663,Z03_KR_PURAM,KR Puram Cable Bridge,12.970902,77.699764,17,Clear,Dry,Medium,Morning,Urban Road,9.3,Sunday,50,non_accident_exposure,Low Risk
+664,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.958054,77.707031,25,Rainy,Wet,Low,Night,Urban Road,3.3,Saturday,75,accident_observed,High Risk
+665,Z05_ECITY,Electronic City Elevated Hwy,12.843858,77.665001,21,Cloudy,Dry,Low,Morning,Highway,9.7,Monday,80,non_accident_exposure,Medium Risk
+666,Z06_MEKHRI,Mekhri Circle Underpass,13.031618,77.610402,9,Foggy,Wet,High,Morning,Urban Road,2.2,Monday,70,accident_observed,High Risk
+667,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.025718,77.535532,19,Clear,Dry,Medium,Morning,Highway,10.3,Tuesday,65,non_accident_exposure,Medium Risk
+668,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.908173,77.476329,15,Cloudy,Dry,Low,Afternoon,Rural Road,8.3,Monday,60,non_accident_exposure,Low Risk
+669,Z09_INDIRANAGAR,Indiranagar 100ft Road,13.003177,77.657491,0,Clear,Dry,Medium,Afternoon,Urban Road,7.6,Wednesday,45,non_accident_exposure,Low Risk
+670,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.100053,77.59478,22,Clear,Damaged,Low,Morning,Rural Road,10.5,Friday,95,non_accident_exposure,High Risk
+671,Z01_SILK_BOARD,Silk Board Junction,12.928088,77.624235,11,Clear,Dry,High,Night,Highway,11.7,Saturday,70,accident_observed,Medium Risk
+672,Z02_HEBBAL,Hebbal Flyover Interchange,13.008624,77.574445,15,Rainy,Wet,Medium,Morning,Rural Road,5.8,Sunday,60,accident_observed,High Risk
+673,Z03_KR_PURAM,KR Puram Cable Bridge,13.001572,77.68663,21,Clear,Dry,High,Morning,Highway,8.7,Saturday,70,accident_observed,Medium Risk
+674,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.958136,77.699242,25,Clear,Dry,High,Morning,Urban Road,11.0,Saturday,35,accident_observed,Medium Risk
+675,Z05_ECITY,Electronic City Elevated Hwy,12.875026,77.633753,0,Clear,Dry,High,Night,Rural Road,10.9,Tuesday,70,non_accident_exposure,Medium Risk
+676,Z06_MEKHRI,Mekhri Circle Underpass,13.009924,77.582862,16,Rainy,Wet,High,Afternoon,Urban Road,4.4,Monday,60,accident_observed,High Risk
+677,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.022622,77.535823,19,Clear,Dry,Low,Evening,Highway,9.2,Sunday,55,non_accident_exposure,Medium Risk
+678,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.933263,77.502822,0,Clear,Damaged,Medium,Night,Rural Road,11.4,Wednesday,60,non_accident_exposure,Medium Risk
+679,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.982992,77.64489,22,Clear,Dry,High,Afternoon,Urban Road,10.2,Sunday,55,non_accident_exposure,Medium Risk
+680,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.091428,77.595788,20,Clear,Dry,Medium,Morning,Rural Road,11.1,Friday,75,accident_observed,Medium Risk
+681,Z01_SILK_BOARD,Silk Board Junction,12.939691,77.646028,0,Clear,Dry,Low,Evening,Urban Road,8.9,Wednesday,70,non_accident_exposure,Low Risk
+682,Z02_HEBBAL,Hebbal Flyover Interchange,13.039649,77.599094,32,Cloudy,Dry,High,Morning,Highway,8.0,Saturday,60,non_accident_exposure,High Risk
+683,Z03_KR_PURAM,KR Puram Cable Bridge,13.008446,77.689115,21,Cloudy,Wet,High,Morning,Highway,9.3,Friday,60,accident_observed,High Risk
+684,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.988715,77.681167,12,Clear,Dry,High,Afternoon,Urban Road,8.5,Monday,35,non_accident_exposure,Medium Risk
+685,Z05_ECITY,Electronic City Elevated Hwy,12.8388,77.659122,21,Cloudy,Dry,Low,Afternoon,Highway,7.7,Saturday,70,non_accident_exposure,Medium Risk
+686,Z06_MEKHRI,Mekhri Circle Underpass,13.013629,77.579494,16,Cloudy,Damaged,Low,Morning,Urban Road,11.2,Friday,60,accident_observed,Medium Risk
+687,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.011876,77.559203,0,Foggy,Wet,High,Morning,Rural Road,1.4,Wednesday,75,accident_observed,High Risk
+688,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.91222,77.47831,15,Clear,Damaged,Medium,Evening,Rural Road,9.4,Saturday,90,accident_observed,High Risk
+689,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.965563,77.652494,4,Foggy,Damaged,High,Morning,Urban Road,2.8,Thursday,35,accident_observed,High Risk
+690,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.121987,77.570372,0,Clear,Wet,Low,Afternoon,Urban Road,11.9,Sunday,85,non_accident_exposure,Low Risk
+691,Z01_SILK_BOARD,Silk Board Junction,12.92253,77.626611,18,Cloudy,Dry,Low,Morning,Highway,11.0,Sunday,70,accident_observed,Medium Risk
+692,Z02_HEBBAL,Hebbal Flyover Interchange,13.040551,77.599832,32,Rainy,Wet,High,Afternoon,Highway,1.0,Sunday,100,non_accident_exposure,High Risk
+693,Z03_KR_PURAM,KR Puram Cable Bridge,13.021521,77.664029,0,Foggy,Wet,High,Morning,Urban Road,3.1,Thursday,50,accident_observed,High Risk
+694,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.965612,77.701061,25,Rainy,Damaged,Medium,Night,Urban Road,1.2,Tuesday,75,accident_observed,High Risk
+695,Z05_ECITY,Electronic City Elevated Hwy,12.845156,77.653278,21,Rainy,Wet,Medium,Evening,Highway,3.4,Friday,80,accident_observed,High Risk
+696,Z06_MEKHRI,Mekhri Circle Underpass,12.991767,77.554852,0,Cloudy,Dry,Medium,Night,Urban Road,9.6,Wednesday,40,accident_observed,Medium Risk
+697,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.027143,77.534816,19,Clear,Dry,Low,Evening,Highway,8.8,Saturday,55,non_accident_exposure,Medium Risk
+698,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.910419,77.489179,15,Rainy,Dry,Low,Evening,Rural Road,4.5,Saturday,50,non_accident_exposure,High Risk
+699,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.998231,77.665736,0,Clear,Dry,Medium,Afternoon,Urban Road,8.4,Friday,35,non_accident_exposure,Low Risk
+700,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.103016,77.593663,22,Rainy,Wet,High,Evening,Rural Road,3.1,Sunday,95,accident_observed,High Risk
+701,Z01_SILK_BOARD,Silk Board Junction,12.91441,77.624355,18,Cloudy,Damaged,High,Afternoon,Highway,6.5,Tuesday,50,accident_observed,High Risk
+702,Z02_HEBBAL,Hebbal Flyover Interchange,13.018471,77.619232,0,Rainy,Wet,Low,Night,Rural Road,5.2,Sunday,90,accident_observed,High Risk
+703,Z03_KR_PURAM,KR Puram Cable Bridge,12.994762,77.692801,17,Clear,Dry,Low,Afternoon,Highway,9.6,Saturday,70,non_accident_exposure,Low Risk
+704,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.948882,77.691417,9,Foggy,Wet,Medium,Afternoon,Urban Road,1.7,Monday,55,non_accident_exposure,High Risk
+705,Z05_ECITY,Electronic City Elevated Hwy,12.872584,77.634711,0,Cloudy,Damaged,Medium,Afternoon,Urban Road,7.1,Tuesday,90,non_accident_exposure,Medium Risk
+706,Z06_MEKHRI,Mekhri Circle Underpass,13.014476,77.577775,16,Cloudy,Dry,Medium,Morning,Urban Road,6.1,Saturday,50,non_accident_exposure,Medium Risk
+707,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.013914,77.551738,1,Foggy,Dry,High,Morning,Highway,0.6,Sunday,75,accident_observed,High Risk
+708,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.935849,77.467151,0,Clear,Damaged,High,Afternoon,Urban Road,6.9,Monday,80,non_accident_exposure,High Risk
+709,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.982755,77.64486,22,Foggy,Wet,Medium,Afternoon,Urban Road,3.1,Saturday,65,accident_observed,High Risk
+710,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.095769,77.605788,18,Clear,Damaged,Medium,Morning,Rural Road,10.3,Saturday,85,accident_observed,High Risk
+711,Z01_SILK_BOARD,Silk Board Junction,12.901596,77.596408,0,Clear,Dry,Low,Night,Urban Road,7.7,Saturday,40,accident_observed,Low Risk
+712,Z02_HEBBAL,Hebbal Flyover Interchange,13.042339,77.586774,27,Clear,Damaged,Low,Afternoon,Highway,6.5,Saturday,60,accident_observed,High Risk
+713,Z03_KR_PURAM,KR Puram Cable Bridge,12.989191,77.676757,6,Cloudy,Wet,Medium,Night,Highway,7.3,Monday,60,non_accident_exposure,High Risk
+714,Z04_MARATHAHALLI,Marathahalli Outer Ring Rd,12.931394,77.680822,0,Clear,Dry,High,Evening,Rural Road,7.7,Tuesday,45,accident_observed,Medium Risk
+715,Z05_ECITY,Electronic City Elevated Hwy,12.850003,77.674742,6,Clear,Dry,Medium,Evening,Highway,6.6,Wednesday,100,non_accident_exposure,Medium Risk
+716,Z06_MEKHRI,Mekhri Circle Underpass,13.014115,77.593659,15,Rainy,Wet,High,Night,Urban Road,2.2,Wednesday,50,accident_observed,High Risk
+717,Z07_GORAGUNTEPALYA,Goraguntepalya Junction,13.045043,77.52151,1,Rainy,Dry,High,Afternoon,Rural Road,1.6,Tuesday,75,accident_observed,High Risk
+718,Z08_KENGERI,Kengeri Mysore Rd Corridor,12.905346,77.481574,15,Foggy,Wet,Low,Afternoon,Rural Road,3.1,Thursday,80,accident_observed,High Risk
+719,Z09_INDIRANAGAR,Indiranagar 100ft Road,12.976887,77.638775,22,Cloudy,Dry,Low,Morning,Urban Road,8.8,Thursday,65,non_accident_exposure,Medium Risk
+720,Z10_DEVANAHALLI,Yelahanka Peripheral Rd,13.123751,77.577006,0,Clear,Dry,Medium,Morning,Urban Road,10.1,Sunday,95,accident_observed,Low Risk

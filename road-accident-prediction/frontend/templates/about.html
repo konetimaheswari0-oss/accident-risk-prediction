@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}About Project — RoadGuard AI{% endblock %}
+{% block content %}
+<div class="card-clean p-4">
+  <h1 class="h4 fw-bold">About the Project</h1>
+  <p class="text-muted">
+    RoadGuard AI is a final-year academic decision-support platform combining Random Forest
+    classification with DBSCAN geospatial clustering, SQLite persistence, and Leaflet.js
+    OpenStreetMap visualization.
+  </p>
+  <h2 class="h6 fw-bold mt-3">Data &amp; Validation Transparency</h2>
+  <ul class="small text-muted mb-0">
+    <li>Uses synthetic educational road accident and location-time exposure datasets.</li>
+    <li>Evaluates Random Forest performance via 5-fold location-grouped cross-validation.</li>
+    <li>Relative risk scores (0–100) do not represent certified real-world probabilities.</li>
+  </ul>
+</div>
+{% endblock %}

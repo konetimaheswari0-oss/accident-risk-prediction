@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Interactive Map — RoadGuard AI{% endblock %}
+{% block content %}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+  <div>
+    <h1 class="h4 fw-bold mb-0">Interactive Accident &amp; Hotspot Map</h1>
+    <p class="small text-muted mb-0">Click anywhere or drag the pin to evaluate coordinates</p>
+  </div>
+  <form id="map-search-form" class="d-flex gap-2">
+    <input id="map-search-input" class="form-control form-control-sm" placeholder="Search place..." />
+    <button class="btn btn-dark btn-sm" type="submit">Search</button>
+  </form>
+</div>
+
+<div class="card-clean p-3 mb-3">
+  <div class="row g-2 align-items-end">
+    <div class="col-md-3">
+      <label class="form-label small fw-semibold">Risk Category</label>
+      <select id="filter-risk" class="form-select form-select-sm">
+        <option value="All">All</option>
+        <option value="Low Risk">Low Risk</option>
+        <option value="Medium Risk">Medium Risk</option>
+        <option value="High Risk">High Risk</option>
+      </select>
+    </div>
+    <div class="col-md-3">
+      <label class="form-label small fw-semibold">Weather</label>
+      <select id="filter-weather" class="form-select form-select-sm">
+        <option value="All">All</option>
+        <option value="Clear">Clear</option>
+        <option value="Rainy">Rainy</option>
+        <option value="Foggy">Foggy</option>
+        <option value="Cloudy">Cloudy</option>
+      </select>
+    </div>
+    <div class="col-md-3">
+      <label class="form-label small fw-semibold">Start Date</label>
+      <input id="filter-start" type="date" class="form-control form-control-sm" />
+    </div>
+    <div class="col-md-3">
+      <label class="form-label small fw-semibold">End Date</label>
+      <input id="filter-end" type="date" class="form-control form-control-sm" />
+    </div>
+  </div>
+  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mt-3 pt-2 border-top small">
+    <div class="d-flex gap-3">
+      <label><input id="toggle-clusters" type="checkbox" checked /> Marker Clusters</label>
+      <label><input id="toggle-heat" type="checkbox" checked /> Density Heatmap</label>
+      <label><input id="toggle-hotspots" type="checkbox" checked /> DBSCAN Hotspots</label>
+    </div>
+    <div class="d-flex align-items-center gap-3">
+      <span>Selected: <strong id="selected-lat" class="tabular-nums">--</strong>, <strong id="selected-lon" class="tabular-nums">--</strong></span>
+      <button id="predict-selected-btn" type="button" class="btn btn-dark btn-sm">Predict Risk at This Location</button>
+    </div>
+  </div>
+</div>
+
+<div class="card-clean p-2">
+  <div id="accident-map"></div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/map.js') }}"></script>
+{% endblock %}
