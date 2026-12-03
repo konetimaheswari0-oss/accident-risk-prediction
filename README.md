@@ -7,6 +7,12 @@ RoadGuard AI is an intelligent road safety application designed to analyze road 
 
 The system provides an interactive map, accident hotspot visualization, risk assessment, and an analytics dashboard to help users understand potential road safety risks.
 
+## 🌐 Live Demo
+
+🚀 **[Visit RoadGuard-AI Live](https://accident-risk-prediction-7bcz.onrender.com)**
+
+Explore the live application to predict road accident risks and identify accident-prone hotspots.
+
 ### 🎯 Project Objectives
 
 - Predict relative road accident risk.
